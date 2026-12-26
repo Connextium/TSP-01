@@ -1,6 +1,6 @@
 {
-  "title": "Tokenisation Framework: Rights, Lifecycles and EU Permissions",
-  "subtitle": "Combined visual reference for ownership interests, debt claims and stablecoins.",
+  "title": "Tokenisation Cases and Lifecycle Illustrations",
+  "subtitle": "Visual companion with worked RWA, debt, EMT payment and SPV cases.",
   "chapter": "tokenization",
   "slug": "rights-lifecycle-eu-framework",
   "format": "visual-reference",
@@ -10,7 +10,7 @@
   "pdfPages": 15,
   "pdfSha256": "dc47dc6d409370245936d92e50260ba1985c7305320c23e349028520ef5d86f5",
   "euReferenceUrl": "/forums/eu-reference/token-framework/",
-  "abstract": "A 15-sheet visual reference connecting economic purpose, holder rights, issuer and obligor roles, optional custody, token and reserve movements, and EU permissions. Lifecycle diagrams and worked gold, manufacturer debt, EMT payment and SPV debt cases distinguish issuance, transfer, exchange and redemption.",
+  "abstract": "A 15-sheet visual companion illustrating gold ownership, manufacturer notes, EMT supplier payments and SPV debt. Lifecycle diagrams connect issuer and obligor claims, optional custody, token and reserve movements, and EU permission checks.",
   "contents": [
     {
       "id": "framework-and-roles",
@@ -18,7 +18,11 @@
       "label": "Framework and roles",
       "title": "Purpose, rights, movement and permissions",
       "summary": "The framework connects economic purpose, legal rights, movement and permissions, with separate analysis of backing and authoritative records.",
-      "points": ["Identify the asset owner, issuer, each obligor, custodian and intermediary.", "Distinguish token balances, recognised entitlements, liabilities and backing records.", "Lifecycle events need not follow one mandatory sequence; some instruments have no redemption right."]
+      "points": [
+        "Identify the asset owner, issuer, each obligor, custodian and intermediary.",
+        "Distinguish token balances, recognised entitlements, liabilities and backing records.",
+        "Lifecycle events need not follow one mandatory sequence; some instruments have no redemption right."
+      ]
     },
     {
       "id": "digital-token-lifecycle",
@@ -26,7 +30,11 @@
       "label": "Digital asset lifecycle",
       "title": "Digital asset token lifecycle",
       "summary": "Ownership interests and debt claims share movement patterns while their holder rights, backing and permission routes remain instrument-specific.",
-      "points": ["Issuance establishes the interest and recognised holder; subscription proceeds have a documented use.", "A holder transfer, a sale and performance by an obligor are separate events.", "Token custody is optional across the lifecycle and differs from custody of underlying assets."]
+      "points": [
+        "Issuance establishes the interest and recognised holder; subscription proceeds have a documented use.",
+        "A holder transfer, a sale and performance by an obligor are separate events.",
+        "Token custody is optional across the lifecycle and differs from custody of underlying assets."
+      ]
     },
     {
       "id": "emt-lifecycle",
@@ -34,7 +42,11 @@
       "label": "Stablecoin / EMT lifecycle",
       "title": "Stablecoin lifecycle: EU e-money token (EMT)",
       "summary": "An EMT's payment purpose and issuer claim coexist. The diagram follows funded issuance, invoice payment, a later trade and issuer redemption.",
-      "points": ["A payment can transfer existing EMTs without a different token being returned.", "A secondary sale need not change token supply or the issuer's reserve.", "Optional token custody remains separate from received-funds safeguarding and the issuer's redemption obligation."]
+      "points": [
+        "A payment can transfer existing EMTs without a different token being returned.",
+        "A secondary sale need not change token supply or the issuer's reserve.",
+        "Optional token custody remains separate from received-funds safeguarding and the issuer's redemption obligation."
+      ]
     },
     {
       "id": "token-type-comparison",
@@ -42,7 +54,11 @@
       "label": "Token-type comparison",
       "title": "Token-type comparison: rights before labels",
       "summary": "The comparison separates ownership or fund interests, debt claims and EMT/ART arrangements across rights, backing, actors and lifecycle events.",
-      "points": ["RWA describes an economic connection rather than one uniform legal instrument.", "A debt claim does not automatically confer ownership of collateral or a prefunded reserve.", "Identify the legal instrument before assigning its EU regulatory branch."]
+      "points": [
+        "RWA describes an economic connection rather than one uniform legal instrument.",
+        "A debt claim does not automatically confer ownership of collateral or a prefunded reserve.",
+        "Identify the legal instrument before assigning its EU regulatory branch."
+      ]
     },
     {
       "id": "token-and-reserve-records",
@@ -50,7 +66,11 @@
       "label": "Token and reserve records",
       "title": "Token movement does not imply reserve movement",
       "summary": "Four records distinguish token control, legal entitlement, obligations and backing. An ordinary holder transfer can leave aggregate claims and reserves unchanged.",
-      "points": ["In the illustrative 10,000-unit EMT case, a 2,000-unit payment changes holders while aggregate obligations remain EUR10,000.", "Burning 2,000 units before payout leaves a EUR2,000 pending redemption claim.", "Only confirmed payout removes that pending amount; reserve management can also occur independently of holder transfers."]
+      "points": [
+        "In the illustrative 10,000-unit EMT case, a 2,000-unit payment changes holders while aggregate obligations remain EUR10,000.",
+        "Burning 2,000 units before payout leaves a EUR2,000 pending redemption claim.",
+        "Only confirmed payout removes that pending amount; reserve management can also occur independently of holder transfers."
+      ]
     },
     {
       "id": "eu-instrument-classification",
@@ -58,7 +78,11 @@
       "label": "EU instrument classification",
       "title": "EU permissions: classify the instrument first",
       "summary": "The instrument map begins with legal rights and exclusions, then distinguishes financial instruments, deposits, EMTs, ARTs and other in-scope crypto-assets.",
-      "points": ["Tokenised securities and fund units require their securities or fund analysis.", "A tokenised deposit is assessed through its actual deposit relationship.", "EU-level classification interacts with Member State property, contract and insolvency rules."]
+      "points": [
+        "Tokenised securities and fund units require their securities or fund analysis.",
+        "A tokenised deposit is assessed through its actual deposit relationship.",
+        "EU-level classification interacts with Member State property, contract and insolvency rules."
+      ]
     },
     {
       "id": "eu-activity-permissions",
@@ -66,7 +90,11 @@
       "label": "EU activity permissions",
       "title": "EU permissions: identify the actual activity",
       "summary": "Permissions attach to a legal entity and specified activities, including custody, transfer, payment, principal exchange, agency execution, order routing, placement and venue operation.",
-      "points": ["A commercial platform label does not establish permission for every underlying service.", "Client transfer and EMT payment activities require their own service assessment.", "Technical access and a client's mandate are distinct from regulatory authority."]
+      "points": [
+        "A commercial platform label does not establish permission for every underlying service.",
+        "Client transfer and EMT payment activities require their own service assessment.",
+        "Technical access and a client's mandate are distinct from regulatory authority."
+      ]
     },
     {
       "id": "gold-ownership-case",
@@ -74,7 +102,11 @@
       "label": "Gold ownership case",
       "title": "Worked RWA example: allocated gold interest",
       "summary": "The fictional gold case follows issuance, holder transfer, secondary sale and delivery, conditional on valid proprietary and delivery rights.",
-      "points": ["A holder change can leave the same gold in the vault.", "A secondary buyer pays the seller; that price is separate from issuer performance or delivery.", "A one-gram denomination alone does not establish legal title or EU classification."]
+      "points": [
+        "A holder change can leave the same gold in the vault.",
+        "A secondary buyer pays the seller; that price is separate from issuer performance or delivery.",
+        "A one-gram denomination alone does not establish legal title or EU classification."
+      ]
     },
     {
       "id": "manufacturer-debt-case",
@@ -82,7 +114,11 @@
       "label": "Manufacturer debt case",
       "title": "Worked debt example: manufacturer note",
       "summary": "A manufacturer funds its business through an unsecured note. Creditor changes neither move factory assets nor repay the borrowing.",
-      "points": ["The issuer owes the contractual debt from its balance sheet and future ability to pay.", "A gift or secondary sale changes the recognised creditor while the aggregate principal obligation remains.", "Maturity performance requires actual payment and reconciliation of the settled entitlement."]
+      "points": [
+        "The issuer owes the contractual debt from its balance sheet and future ability to pay.",
+        "A gift or secondary sale changes the recognised creditor while the aggregate principal obligation remains.",
+        "Maturity performance requires actual payment and reconciliation of the settled entitlement."
+      ]
     },
     {
       "id": "emt-payment-case",
@@ -90,7 +126,11 @@
       "label": "EMT supplier-payment case",
       "title": "Worked EMT example: supplier payment",
       "summary": "The fictional EUR-S example issues 10,000 units, uses 2,000 for an invoice, sells those units later and then redeems them against the issuer.",
-      "points": ["The invoice payment and the later sale have different counterparties and purposes.", "The issuer's reserve can remain EUR10,000 throughout the holder transfers.", "Completed EUR2,000 redemption reduces the simplified remaining supply, obligation and backing to 8,000."]
+      "points": [
+        "The invoice payment and the later sale have different counterparties and purposes.",
+        "The issuer's reserve can remain EUR10,000 throughout the holder transfers.",
+        "Completed EUR2,000 redemption reduces the simplified remaining supply, obligation and backing to 8,000."
+      ]
     },
     {
       "id": "spv-claims-and-ownership",
@@ -98,7 +138,11 @@
       "label": "SPV claims and ownership",
       "title": "SPV debt: separate issuer and underlying obligor",
       "summary": "Finance SPV issues the notes and owes their payments. OperatingCo owes a separate loan to the SPV, while retaining ownership of its equipment and business.",
-      "points": ["Noteholders have claims against the SPV under the note contract.", "The SPV owns the loan receivable and has its own claim against OperatingCo.", "No direct investor borrower claim, equipment lien, assignment or guarantee is assumed; custody and paying agency do not create one."]
+      "points": [
+        "Noteholders have claims against the SPV under the note contract.",
+        "The SPV owns the loan receivable and has its own claim against OperatingCo.",
+        "No direct investor borrower claim, equipment lien, assignment or guarantee is assumed; custody and paying agency do not create one."
+      ]
     },
     {
       "id": "spv-repayment-flows",
@@ -106,7 +150,11 @@
       "label": "SPV repayment flows",
       "title": "SPV debt: funding, transfer and repayment flows",
       "summary": "The SPV on-lends EUR1 million at 7% while its notes pay 6%. The sheet separates subscription, holder circulation, loan repayment and the note-payment waterfall.",
-      "points": ["Full borrower performance produces EUR1,070,000; EUR5,000 costs leave EUR1,060,000 for noteholders and EUR5,000 residual.", "A 100-note maturity holder receives EUR106,000 in the full-performance example.", "EUR800,000 borrower recovery less EUR5,000 costs leaves EUR795,000 against EUR1,060,000 note claims: a EUR265,000 shortfall."]
+      "points": [
+        "Full borrower performance produces EUR1,070,000; EUR5,000 costs leave EUR1,060,000 for noteholders and EUR5,000 residual.",
+        "A 100-note maturity holder receives EUR106,000 in the full-performance example.",
+        "EUR800,000 borrower recovery less EUR5,000 costs leaves EUR795,000 against EUR1,060,000 note claims: a EUR265,000 shortfall."
+      ]
     },
     {
       "id": "permission-gates-and-evidence",
@@ -114,7 +162,11 @@
       "label": "Permission gates and evidence",
       "title": "Permission gates and completion evidence",
       "summary": "The operating framework connects each event to regulatory authority, transaction eligibility, client mandate, technical access and evidence of completed performance.",
-      "points": ["Issuance, transfer or payment, trading and redemption each need their own authority and completion evidence.", "Burning or returning a token alone does not establish lawful payout, delivery or discharge.", "The EU research clock is 25 December 2026; the sheet distinguishes applicable rules, supervisory treatment and legislative developments."]
+      "points": [
+        "Issuance, transfer or payment, trading and redemption each need their own authority and completion evidence.",
+        "Burning or returning a token alone does not establish lawful payout, delivery or discharge.",
+        "The EU research clock is 25 December 2026; the sheet distinguishes applicable rules, supervisory treatment and legislative developments."
+      ]
     },
     {
       "id": "source-register-1",
@@ -122,7 +174,11 @@
       "label": "Source register / 1",
       "title": "Source register: part 1",
       "summary": "The first register sheet identifies sources R01-R23, covering instrument scope, financial instruments, deposits, EMTs, ARTs and crypto-asset service provisions.",
-      "points": ["Binding legislation, regulator explanations and supervisory guidelines have distinct status.", "Each reference identifies its relevant provisions or dated scope.", "The expanded EU Reference in Forums provides the linked research source register."]
+      "points": [
+        "Binding legislation, regulator explanations and supervisory guidelines have distinct status.",
+        "Each reference identifies its relevant provisions or dated scope.",
+        "The expanded EU Reference in Forums provides the linked research source register."
+      ]
     },
     {
       "id": "source-register-2",
@@ -130,7 +186,11 @@
       "label": "Source register / 2",
       "title": "Source register: part 2",
       "summary": "The second register sheet covers execution, placement, transfer services, payment-law interaction, operating duties, national-law examples and institutional analysis.",
-      "points": ["Legislative progress is distinguished from verified application dates.", "Institutional statistics and economic research are distinguished from product classification.", "The PDF retains its original source numbering, legal-status notes and research cut-off."]
+      "points": [
+        "Legislative progress is distinguished from verified application dates.",
+        "Institutional statistics and economic research are distinguished from product classification.",
+        "The PDF retains its original source numbering, legal-status notes and research cut-off."
+      ]
     }
   ]
 }

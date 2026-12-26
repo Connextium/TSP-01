@@ -456,10 +456,10 @@
     {
       "chapter": "tokenization",
       "slug": "rights-lifecycle-eu-framework",
-      "title": "Tokenisation Framework: Rights, Lifecycles and EU Permissions",
-      "subtitle": "Combined visual reference for ownership interests, debt claims and stablecoins.",
+      "title": "Tokenisation Cases and Lifecycle Illustrations",
+      "subtitle": "Visual companion with worked RWA, debt, EMT payment and SPV cases.",
       "format": "visual-reference",
-      "abstract": "A 15-sheet visual reference connecting economic purpose, holder rights, issuer and obligor roles, optional custody, token and reserve movements, and EU permissions. Lifecycle diagrams and worked gold, manufacturer debt, EMT payment and SPV debt cases distinguish issuance, transfer, exchange and redemption.",
+      "abstract": "A 15-sheet visual companion illustrating gold ownership, manufacturer notes, EMT supplier payments and SPV debt. Lifecycle diagrams connect issuer and obligor claims, optional custody, token and reserve movements, and EU permission checks.",
       "edition": 2,
       "researchCutoff": "2026-12-25",
       "pdfPages": 15,
@@ -660,6 +660,81 @@
       "sourceRegister": "/reports/tokenization/rights-lifecycle-eu-framework/assets/TSP_01_Tokenisation_Combined_Views_Edition_2.pdf#page=14",
       "expandedSourceRegister": "/forums/eu-reference/token-framework/#source-register",
       "placement": "extensible-research-structure"
+    },
+    {
+      "chapter": "tokenization",
+      "slug": "eu-token-framework-brief",
+      "title": "Token Framework: Purpose, Rights, Movement and EU Permissions",
+      "subtitle": "Eight-page EU brief with four practical examples",
+      "abstract": "An eight-page EU token framework covering economic purpose, holder rights, issuer and obligor roles, lifecycle movements, activity permissions and evidence. Four worked cases illustrate EMT supplier payments, manufacturer debt, gold ownership and SPV debt.",
+      "priority": "Brief edition",
+      "format": "brief",
+      "pdfPages": 8,
+      "pdfSha256": "513b56018b40f99db54776e1712438e22f5add7a92d0c917ec7c9bed7ea39495",
+      "pdf": "/reports/tokenization/eu-token-framework-brief/assets/TSP_01_Token_Framework_EU_Brief_8_Pages_2026-12-25.pdf",
+      "researchCutoff": "2026-12-25",
+      "sourceEdition": 2,
+      "sourceUrl": "/forums/eu-reference/token-framework/",
+      "euReferenceUrl": "/forums/eu-reference/token-framework/",
+      "url": "/reports/tokenization/eu-token-framework-brief/",
+      "placement": "extensible-research-structure",
+      "workstreams": [
+        "TRR",
+        "TSR",
+        "TLS",
+        "SPE",
+        "AFG"
+      ],
+      "contents": [
+        {
+          "id": "framework-and-parties",
+          "page": 1,
+          "label": "Framework and parties",
+          "title": "1. Token framework and parties"
+        },
+        {
+          "id": "lifecycle-and-records",
+          "page": 2,
+          "label": "Lifecycle and records",
+          "title": "2. Lifecycle, payment and records"
+        },
+        {
+          "id": "eu-permissions",
+          "page": 3,
+          "label": "EU permissions",
+          "title": "3. EU permissions: instrument and activity"
+        },
+        {
+          "id": "emt-supplier-payment",
+          "page": 4,
+          "label": "EMT supplier payment",
+          "title": "4. EMT example: supplier payment"
+        },
+        {
+          "id": "manufacturer-debt",
+          "page": 5,
+          "label": "Manufacturer debt",
+          "title": "5. Debt example: manufacturer note"
+        },
+        {
+          "id": "gold-ownership",
+          "page": 6,
+          "label": "Gold ownership",
+          "title": "6. RWA example: allocated gold interest"
+        },
+        {
+          "id": "spv-debt",
+          "page": 7,
+          "label": "SPV debt and repayment",
+          "title": "7. SPV debt: two obligation chains"
+        },
+        {
+          "id": "evidence-and-sources",
+          "page": 8,
+          "label": "Evidence, clock and sources",
+          "title": "8. Evidence, regulatory clock and sources"
+        }
+      ]
     }
   ]
 }
