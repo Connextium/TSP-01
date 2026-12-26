@@ -46,7 +46,7 @@ After editing the forum Markdown or source register, regenerate its static pages
 
 ## Chapter 01 / Combined visual reference
 
-`/reports/tokenization/rights-lifecycle-eu-framework/` opens the unchanged 15-sheet combined second-edition PDF, with left-hand sheet navigation, a compact reading guide, PDF download and a link to the EU Reference in Forums. Its Chapter 01 entry is appended inside **Extensible Research Structure**, after the three existing study cards. The Reports library also lists it under Chapter 01.
+`/reports/tokenization/rights-lifecycle-eu-framework/` opens in its compact HTML reading guide, with left-hand navigation, an optional view of the unchanged 15-sheet combined second-edition PDF, PDF download and a link to the EU Reference in Forums. Its Chapter 01 entry is appended inside **Extensible Research Structure**, after the three existing study cards. The Reports library also lists it under Chapter 01.
 
 The publication manifest and guide are in `content/reports/tokenisation-combined-edition-2.json`. Regenerate the page and indexes with `python3 scripts/build-combined-token-reference.py`, then run `npm run build`. Visual references use sheet mappings and a PDF checksum rather than the section schema used by full research studies.
 
@@ -54,6 +54,6 @@ The companion page is titled **Tokenisation Cases and Lifecycle Illustrations**;
 
 ## Token Framework / Nine-page brief
 
-`/reports/tokenization/eu-token-framework-brief/` is the highlighted framework entry within Chapter 01's Extensible Research Structure. It contains a nine-page PDF, the equivalent compact reading view, page navigation and links to the full EU Reference. Each of the four numerical examples has a dedicated page. Appendix A expands 20 abbreviations in alphabetical order on page 9. The brief retains the full report's research cut-off and source IDs; the earlier eight-page PDF remains available at its original asset URL.
+`/reports/tokenization/eu-token-framework-brief/` is the highlighted framework entry within Chapter 01's Extensible Research Structure. It opens in the compact HTML reading view, with an optional nine-page PDF view, PDF download, page navigation and links to the full EU Reference. Each of the four numerical examples has a dedicated page. Appendix A expands 20 abbreviations in alphabetical order on page 9. The brief retains the full report's research cut-off and source IDs; the earlier eight-page PDF remains available at its original asset URL.
 
 The authored source is `content/reports/eu-token-framework-brief.md`. Build the PDF and publication with `python3 scripts/build-eu-token-brief.py --build-pdf --pdf-output <absolute-output.pdf>`. Without `--build-pdf`, the script reuses the checked PDF to regenerate the page and catalogs. PDF generation needs ReportLab, PyMuPDF and the DejaVu fonts; the deployed static site only needs its normal Node validation command.

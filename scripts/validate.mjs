@@ -37,7 +37,7 @@ for(const report of catalog.reports){
  if(['visual-reference','brief'].includes(report.format)){
   const expectedPages=report.format==='brief'?9:15;
   ok(report.pdfPages===expectedPages&&report.contents.length===expectedPages,'Incorrect PDF publication page count');
-  ok(html.includes('data-initial-view="pdf"'),'PDF publication must open in PDF view');
+  ok(html.includes('data-initial-view="reading"'),'Reports must open in HTML reading view');
   ok(html.includes('href="'+report.euReferenceUrl+'"'),'Missing Forums EU Reference link');
   const pdfPath=report.pdf.replace(/^\/+/, '');
   ok(has(pdfPath),'Missing combined reference PDF');
