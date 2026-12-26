@@ -1,0 +1,1642 @@
+{
+  "sourcePdfSha256": "dc47dc6d409370245936d92e50260ba1985c7305320c23e349028520ef5d86f5",
+  "sections": {
+    "framework-and-roles": {
+      "title": "Purpose, rights, movement and permissions",
+      "intro": "The framework connects economic purpose, legal rights, movement and permissions, with separate analysis of backing and authoritative records.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "01  ECONOMIC PURPOSE",
+          "text": "Payment, investment, funding, access or evidence of ownership; one token can serve several purposes."
+        },
+        {
+          "type": "callout",
+          "title": "02  HOLDER RIGHTS",
+          "text": "Proprietary, contractual or statutory rights; identified debtor, governing law, recourse and performance triggers."
+        },
+        {
+          "type": "callout",
+          "title": "03  MOVEMENT / EVENT",
+          "text": "Issuance, gifts, payments, custody moves, sales, swaps, redemption and maturity have distinct movement and settlement consequences."
+        },
+        {
+          "type": "callout",
+          "title": "04  REQUIRED PERMISSIONS",
+          "text": "Instrument classification, each entity’s actual services, regulatory authority, client mandate and transaction eligibility."
+        },
+        {
+          "type": "heading",
+          "text": "LEGAL AND OPERATIONAL ROLES"
+        },
+        {
+          "type": "callout",
+          "title": "Asset owner",
+          "text": "Holds legal title to the underlying property. A fund/SPV may own it rather than token holders."
+        },
+        {
+          "type": "callout",
+          "title": "Issuer",
+          "text": "Creates the legal instrument and undertakes its issuance obligations; technical minting is a separate task."
+        },
+        {
+          "type": "callout",
+          "title": "Obligor",
+          "text": "Owes repayment, redemption or delivery. An underlying borrower and note issuer may be different debtors."
+        },
+        {
+          "type": "callout",
+          "title": "Custodian",
+          "text": "Safeguards assets or controls access. Token custody and underlying/reserve custody are different functions."
+        },
+        {
+          "type": "callout",
+          "title": "Distributor / intermediary",
+          "text": "Markets, places, routes, executes, transfers or exchanges; each actual function has its own permission analysis."
+        },
+        {
+          "type": "heading",
+          "text": "ILLUSTRATIVE CLAIM RELATIONSHIP"
+        },
+        {
+          "type": "flows",
+          "rows": [
+            {
+              "from": "Holder",
+              "to": "Instrument obligor",
+              "movement": "Enforceable performance claim"
+            },
+            {
+              "from": "Issuer / asset structure",
+              "to": "Instrument obligor",
+              "movement": "Legal relationship, if different"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For EMTs, the issuer is the redemption obligor. A note or SPV structure can contain separate issuer-to-holder and borrower-to-SPV obligations."
+        },
+        {
+          "type": "callout",
+          "title": "BACKING CAN DIFFER",
+          "text": "Allocated property; a segregated reserve; pledged collateral; a fund portfolio; or the obligor’s general balance sheet and future ability to pay. A claim need not be prefunded."
+        },
+        {
+          "type": "callout",
+          "title": "FOUR RECORDS CAN DIFFER",
+          "text": "Token balances; recognised holder entitlements; issuer/obligor liabilities; and reserve/asset records. A ledger event alone does not establish all four."
+        },
+        {
+          "type": "callout",
+          "title": "LIFECYCLE EVENTS ARE NOT A MANDATORY SEQUENCE",
+          "text": "A payment can move an existing token without a swap. A sale is a separate event. Custody is a standing service choice across the lifecycle. Some instruments have no redemption right, and events need not occur in the illustrated order."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R02",
+        "R03",
+        "R10",
+        "R15",
+        "R22",
+        "R47"
+      ],
+      "figure": {
+        "file": "framework-claims.svg",
+        "sourcePage": 1,
+        "clip": [
+          58,
+          804,
+          2342,
+          1040
+        ],
+        "alt": "Holder claim, instrument obligor and issuer or asset structure",
+        "caption": "The holder’s performance claim is distinct from the issuer and underlying asset structure."
+      }
+    },
+    "digital-token-lifecycle": {
+      "title": "Digital asset token lifecycle",
+      "intro": "Ownership interests and debt claims share movement patterns; their holder rights, backing and EU permission routes remain instrument-specific.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Issuer",
+          "text": "Creates/registers the instrument and its issuance terms."
+        },
+        {
+          "type": "callout",
+          "title": "Obligor",
+          "text": "Owes the specified payment or delivery; may be the issuer."
+        },
+        {
+          "type": "callout",
+          "title": "Asset owner",
+          "text": "Holds legal title to property or collateral, if any."
+        },
+        {
+          "type": "callout",
+          "title": "Asset custodian",
+          "text": "Safeguards underlying assets where the structure needs one."
+        },
+        {
+          "type": "stage",
+          "title": "01  ISSUANCE / ALLOCATION",
+          "text": "Issuance establishes the defined interest, recognised holder and documented use of subscription proceeds.",
+          "flows": [
+            {
+              "from": "Issuer",
+              "to": "Holder A",
+              "movement": "New instrument token"
+            },
+            {
+              "from": "Holder A",
+              "to": "Issuer",
+              "movement": "Subscription token B*"
+            }
+          ],
+          "notes": [
+            {
+              "text": "* Where lawful. Distributor optional; placement is a distinct service."
+            },
+            {
+              "text": "EU: offer/fund rules + actual placement activity [R04–R07, R42, R48]",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "02  TRANSFER / POSSIBLE PAYMENT",
+          "text": "An existing holding moves through the recognised legal mechanics; eligibility, consent and register conditions may apply.",
+          "flows": [
+            {
+              "from": "Holder A",
+              "to": "Holder B",
+              "movement": "Same token / valid interest"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Gift: no price leg. Payment: discharge the agreed obligation."
+            },
+            {
+              "text": "No intrinsic movement of underlying assets or reserves."
+            },
+            {
+              "text": "EU: permissions follow the instrument and actual client transfer, settlement or payment service.",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "03  SALE / EXCHANGE",
+          "text": "A purchase or swap has consideration in funds or another asset; the intermediary’s role determines its service category.",
+          "flows": [
+            {
+              "from": "Seller B",
+              "to": "Buyer C",
+              "movement": "Existing instrument token"
+            },
+            {
+              "from": "Buyer C",
+              "to": "Seller B",
+              "movement": "Example price: payment token B"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Both legs require settlement. Trading does not repay the obligor."
+            },
+            {
+              "text": "EU: MiFID investment service if a financial instrument; MiCA if in scope.",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "04  REDEMPTION / MATURITY / DELIVERY",
+          "text": "Only where a right exists: the obligor performs; the issuer/register retires the settled entitlement under the rules.",
+          "flows": [
+            {
+              "from": "Holder C",
+              "to": "Obligor",
+              "movement": "Claim"
+            },
+            {
+              "from": "Obligor",
+              "to": "Agent*",
+              "movement": "Instruct"
+            },
+            {
+              "from": "Agent*",
+              "to": "Holder C",
+              "movement": "Lawful payout / delivery; verify performance"
+            }
+          ],
+          "notes": [
+            {
+              "text": "* Paying/vault agent is not automatically the debtor. ART: combined sheet 6.",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "TOKEN CUSTODY IS OPTIONAL ACROSS ALL FOUR STAGES",
+          "text": "Self-custody OR an appointed token custodian. Key control, the recognised holder and title to the underlying asset can differ. An internal client transfer can occur without moving an omnibus on-chain balance. [R22, R43]"
+        },
+        {
+          "type": "paragraph",
+          "text": "EU boundary: security/fund-unit instruments fall outside MiCA; relevant investment/fund, property and national law apply. A MiCA-in-scope asset requires the corresponding crypto-asset activity analysis. An EMT price leg has its own rules."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R22",
+        "R42",
+        "R43",
+        "R48"
+      ],
+      "figure": {
+        "file": "digital-token-lifecycle.svg",
+        "sourcePage": 2,
+        "clip": [
+          58,
+          445,
+          2342,
+          1270
+        ],
+        "alt": "Digital asset issuance, transfer, exchange and obligor performance",
+        "caption": "Four lifecycle events; token custody can be self-managed or separately appointed."
+      }
+    },
+    "emt-lifecycle": {
+      "title": "Stablecoin lifecycle: EU e-money token (EMT)",
+      "intro": "Payment purpose and issuer claim coexist. This view uses an EMT referencing one official currency; ART differences are mapped on combined sheets 4 and 6.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Issuer",
+          "text": "Credit institution or EMI route; creates the instrument."
+        },
+        {
+          "type": "callout",
+          "title": "Redemption obligor",
+          "text": "The same EMT legal issuer owes the holder’s Article 49 claim."
+        },
+        {
+          "type": "callout",
+          "title": "Reserve / funds owner",
+          "text": "The legal account/asset holder and safeguarding structure determine the relationship to the backing."
+        },
+        {
+          "type": "callout",
+          "title": "Bank / asset custodian",
+          "text": "Holds relevant funds/assets; it is not automatically the EMT obligor."
+        },
+        {
+          "type": "stage",
+          "title": "01  FUNDED ISSUANCE",
+          "text": "EMTs are issued at par on receipt of funds. Funding and issuance are separate legs.",
+          "flows": [
+            {
+              "from": "Subscriber A",
+              "to": "EMT issuer",
+              "movement": "Funding: bank money"
+            },
+            {
+              "from": "EMT issuer",
+              "to": "Subscriber A",
+              "movement": "New EMT units"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Safeguarded funds grow with funded issue in this simple model."
+            },
+            {
+              "text": "EU: MiCA 48/49/54 + EMD safeguarding [R09–R12]",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "02  TRANSFER / INVOICE PAYMENT",
+          "text": "A transfers existing EMTs to B for an accepted invoice; B does not need to return a different token.",
+          "flows": [
+            {
+              "from": "Buyer A",
+              "to": "Supplier B",
+              "movement": "Same EMT / issuer claim"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Invoice discharge follows the agreement and applicable law."
+            },
+            {
+              "text": "Supply, total issuer claim and reserve can all remain unchanged."
+            },
+            {
+              "text": "Provider: MiCA 59/82 + PSD2 activity assessment [R19, R21, R27, R31–R33]",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "03  SALE / TOKEN EXCHANGE",
+          "text": "A later trade is a separate event: B sells EMTs to C for funds or another token.",
+          "flows": [
+            {
+              "from": "Seller B",
+              "to": "Buyer C",
+              "movement": "Existing EMT units"
+            },
+            {
+              "from": "Buyer C",
+              "to": "Seller B",
+              "movement": "Example price: token B"
+            }
+          ],
+          "notes": [
+            {
+              "text": "This sale need not mint, burn or move the issuer’s reserve."
+            },
+            {
+              "text": "Principal exchange / agency execution / venue are distinct [R23, R24, R49]",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "04  ISSUER REDEMPTION",
+          "text": "Article 49: at any time and at par, in funds other than electronic money. A token swap is not this payout.",
+          "flows": [
+            {
+              "from": "Holder C",
+              "to": "EMT issuer",
+              "movement": "Return"
+            },
+            {
+              "from": "EMT issuer",
+              "to": "Bank",
+              "movement": "Order"
+            },
+            {
+              "from": "Bank",
+              "to": "Holder C",
+              "movement": "Bank-money payout to C; backing is used"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Payout, liability and retirement are separate records; burn alone is insufficient. [R10]",
+              "permission": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "OPTIONAL TOKEN CUSTODY IS DIFFERENT FROM REQUIRED SAFEGUARDING",
+          "text": "A holder can self-custody or appoint a provider. Client custody/transfer permissions and mandates are separate from the issuer’s received-funds safeguards. An outsourced bank or agent does not replace the issuer’s obligation. [R11, R21, R22]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Article 54: at least 30% of relevant received funds in separate bank accounts; remainder in qualifying liquid, low-risk, same-currency instruments. Significant EMTs have additional rules. No redemption fee, subject to the recovery qualification; holding-period interest is prohibited. [R10, R11, R17, R18]"
+        }
+      ],
+      "sourceIds": [
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R17",
+        "R18",
+        "R19",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R27",
+        "R31",
+        "R32",
+        "R33",
+        "R49"
+      ],
+      "figure": {
+        "file": "emt-lifecycle.svg",
+        "sourcePage": 3,
+        "clip": [
+          58,
+          445,
+          2342,
+          1270
+        ],
+        "alt": "EMT funded issuance, invoice payment, later exchange and issuer redemption",
+        "caption": "Payment transfers the existing EMT; exchange and issuer redemption are separate events."
+      }
+    },
+    "token-type-comparison": {
+      "title": "Token-type comparison: rights before labels",
+      "intro": "RWA is an economic description. Debt can be an RWA; stablecoins can carry claims. The legal instrument determines the EU branch.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Dimension / event",
+            "RWA ownership / fund interest",
+            "Debt claim",
+            "Stablecoin: EMT / ART"
+          ],
+          "rows": [
+            [
+              "Purpose / rights",
+              "Ownership, share or fund interest. A fund/SPV unit need not convey direct title to each underlying asset.",
+              "Creditor right to specified repayment/performance. No equity or collateral ownership follows merely from holding a note.",
+              "Payment plus issuer claim. EMT: one official currency. ART: other reference assets/rights, after exclusions."
+            ],
+            [
+              "Issuer / obligor",
+              "Issuer creates units/shares; the fund/SPV and service providers owe their documented duties. No universal par guarantee.",
+              "Identify legal issuer and each debtor. A borrower, SPV issuer and guarantor may create separate claim relationships.",
+              "EMT issuer owes statutory redemption. ART issuer owes Article 39 performance; reserve protections have their own legal basis."
+            ],
+            [
+              "Backing / custody",
+              "Property or fund portfolio; legal title, beneficial interests and token access must be recorded separately.",
+              "Unsecured: balance sheet/future payment capacity. Secured: additional collateral rights, ranking and enforcement; no automatic reserve.",
+              "EMT: received-funds safeguards. ART: reserve under Articles 36–37. Token custody is a separate optional client service."
+            ],
+            [
+              "01  Issue",
+              "Establish title/structure and valid units; document where investor funds go. Fund and offer rules may apply.",
+              "Create contractual payment rights; allocate to eligible lenders/investors; identify any placement activity.",
+              "EMT: par issue on funds received. ART: authorised/qualified issuer route and reserve changes with issuance."
+            ],
+            [
+              "02  Transfer / payment",
+              "Recognised transfer mechanics move the interest; the underlying asset may remain with the structure.",
+              "Assignment/register mechanics move creditor rights. The debtor and total debt normally stay the same.",
+              "Existing EMT can pay an invoice without a swap. Supply and reserve can remain unchanged while the holder changes."
+            ],
+            [
+              "03  Sale / exchange",
+              "Sold interest moves against funds or another asset; coordinate settlement and recognised ownership change.",
+              "A secondary sale changes creditor and price exposure; it does not itself repay outstanding principal.",
+              "Trading existing tokens is separate from issuer redemption. Classify principal dealing, agency execution or venue operation."
+            ],
+            [
+              "04  Performance",
+              "Delivery, NAV redemption or distributions depend on the actual rights. Some interests are not redeemable.",
+              "Principal/interest at maturity or scheduled dates; default/recovery is a separate path. Cancel only settled entitlements.",
+              "EMT: par non-e-money funds. ART: market-value non-e-money funds or referenced assets, with Article 39 options/conditions."
+            ],
+            [
+              "EU permission path",
+              "Security/fund unit: securities/fund regime, outside MiCA. Direct property interest needs national-law and classification analysis.",
+              "Transferable security: MiFID/offer rules, outside MiCA. Other debt arrangements require their own scope analysis.",
+              "EMT/ART issuer routes differ. CASP services: Articles 59/60 + actual activity; EMT payment services also need PSD2 assessment."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Across all columns: optional token custody can exist at any stage. Custodian ≠ automatic debtor. A valid token transfer, legal entitlement transfer and final settlement require different evidence."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R08",
+        "R10",
+        "R11",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R19",
+        "R20",
+        "R22",
+        "R31",
+        "R42",
+        "R43"
+      ]
+    },
+    "token-and-reserve-records": {
+      "title": "Token movement does not imply reserve movement",
+      "intro": "Four records distinguish token control, legal entitlement, obligations and backing. An ordinary transfer can change the holder while total claims and backing remain unchanged.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Record",
+            "What it establishes",
+            "After an ordinary EUR2,000 EMT payment"
+          ],
+          "rows": [
+            [
+              "Token record",
+              "Address/account balances; circulating units.",
+              "A −2,000 / B +2,000; aggregate units stay 10,000."
+            ],
+            [
+              "Entitlement record",
+              "Recognised holder, client position or register.",
+              "B replaces A for those units if the transfer is legally effective."
+            ],
+            [
+              "Obligation record",
+              "Issuer/obligor liabilities, including pending payouts.",
+              "Total claim remains EUR10,000 in the simple EMT example."
+            ],
+            [
+              "Backing record",
+              "Reserve/property ownership, location, value and restrictions.",
+              "No associated reserve movement is intrinsically required."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "ASSUMED CASH-BACKED EMT: BURN-TO-PAYOUT GAP"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Snapshot",
+            "Units",
+            "Token claims",
+            "Pending payout",
+            "Total obligation",
+            "Backing cash"
+          ],
+          "rows": [
+            [
+              "Funded issuance",
+              "10,000",
+              "EUR10,000",
+              "EUR0",
+              "EUR10,000",
+              "EUR10,000"
+            ],
+            [
+              "Payment of 2,000",
+              "10,000",
+              "EUR10,000",
+              "EUR0",
+              "EUR10,000",
+              "EUR10,000"
+            ],
+            [
+              "Those units trade",
+              "10,000",
+              "EUR10,000",
+              "EUR0",
+              "EUR10,000",
+              "EUR10,000"
+            ],
+            [
+              "If burn occurs first",
+              "8,000",
+              "EUR8,000",
+              "EUR2,000",
+              "EUR10,000",
+              "EUR10,000"
+            ],
+            [
+              "Confirmed payout",
+              "8,000",
+              "EUR8,000",
+              "EUR0",
+              "EUR8,000",
+              "EUR8,000"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "SUPPLY REDUCTION IS NOT PROOF OF PAYMENT",
+          "text": "If tokens burn before payout, preserve the unpaid redemption claim. The timing shown is illustrative, not a legally required sequence or an IFRS journal."
+        },
+        {
+          "type": "callout",
+          "title": "BACKING CAN MOVE FOR OTHER REASONS",
+          "text": "Reserve investment/liquidity management can occur without a holder transfer. Bank deposit transfers between banks may involve interbank settlement."
+        }
+      ],
+      "sourceIds": [
+        "R08",
+        "R10",
+        "R11",
+        "R14",
+        "R22"
+      ]
+    },
+    "eu-instrument-classification": {
+      "title": "EU permissions: classify the instrument first",
+      "intro": "Reference scope: EU27, with Member State law where relevant. The UK, Switzerland and EEA incorporation require separate analysis. Legal rights and exclusions determine the instrument branch.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "SCOPE SCREEN: FINANCIAL INSTRUMENT, DEPOSIT OR OTHER EXCLUSION",
+          "text": "If yes, assess the securities/fund or banking branch. MiCA Article 2 excludes these instruments. A bank-issued token is not automatically a deposit; RWA, stablecoin and digital asset are not sufficient legal classifications. [R01–R04, R08]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Instrument branch",
+            "Classification basis",
+            "Issuer / offer route",
+            "Service and settlement consequences"
+          ],
+          "rows": [
+            [
+              "Security / fund unit",
+              "Shares, transferable bonds and collective-investment units: substance and rights determine classification.",
+              "Corporate/fund and offer/prospectus rules; manager/depositary framework where relevant.",
+              "Appropriate MiFID/banking/CSD or fund-service analysis. DLT Pilot permissions are infrastructure-specific."
+            ],
+            [
+              "Tokenised deposit",
+              "An actual bank deposit claim recorded on DLT.",
+              "Authorised deposit-taking bank and banking/deposit framework.",
+              "Payment, account and settlement activities; do not copy CASP categories onto an excluded deposit."
+            ],
+            [
+              "EMT",
+              "Purports to maintain value by reference to one official currency. Holder has an issuer claim.",
+              "Credit institution or EMI route; MiCA Article 48 conditions and white paper. Par issuance/redemption; safeguards.",
+              "CASP or Article 60 route per service. EMT custody/transfer/payment activities require the separate PSD2 assessment."
+            ],
+            [
+              "ART",
+              "Other reference assets/rights; apply exclusions first. Gold reference alone does not settle classification.",
+              "MiCA Article 16 authorisation/credit-institution route or specific exception. Reserve and eligible separate custodian.",
+              "CASP or Article 60 route per service. Article 39 redemption is non-e-money funds or referenced-asset delivery."
+            ],
+            [
+              "Other MiCA asset",
+              "In-scope crypto-asset outside EMT/ART.",
+              "Title II offer/admission, white-paper and notification duties/exceptions. A notified white paper is not an issuer licence.",
+              "CASP authorisation or applicable Article 60 notification/equivalence route for the precise services."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "EMT redemption: Article 49, par funds other than electronic money. ART redemption: Article 39, market-value funds other than electronic money or referenced assets; applicable fiat option/conditions matter. Selling either token for an EMT is a separate trade."
+        },
+        {
+          "type": "paragraph",
+          "text": "The permission analysis links a legal entity, actual activity, territory, counterparties and supporting evidence. Technology labels do not establish authorisation or exemption."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R19",
+        "R20",
+        "R41",
+        "R42",
+        "R48"
+      ]
+    },
+    "eu-activity-permissions": {
+      "title": "EU permissions: identify the actual activity",
+      "intro": "Permissions belong to a legal entity and specified services. A transfer, a client payment and a trading screen can require different analyses.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Actual function",
+            "MiCA / EMT assessment",
+            "Financial-instrument or other boundary"
+          ],
+          "rows": [
+            [
+              "Client token custody",
+              "MiCA 59/60 + Article 75 custody and administration; mandate, position records and segregation.",
+              "Securities custody/bank/CSD/national rules. MiFID ancillary custody alone is not a stand-alone authorisation."
+            ],
+            [
+              "Transfer for a client",
+              "MiCA 59/60 + Article 82 transfer service. For EMT payment activity, examine PSD2/Article 70(4).",
+              "Recognised securities transfer/settlement, bank-account or payment function, depending on instrument and facts."
+            ],
+            [
+              "Principal exchange",
+              "Article 77: exchange using the firm’s own capital; commercial policy, pricing and client terms.",
+              "MiFID dealing-on-own-account analysis where the traded instrument is a financial instrument."
+            ],
+            [
+              "Agency execution",
+              "Article 78: execute client purchase/sale orders; execution policy and consent.",
+              "MiFID execution-of-orders service; investment-service permissions and conduct duties."
+            ],
+            [
+              "Order routing",
+              "Article 80: reception and transmission of orders.",
+              "MiFID reception/transmission analysis. Receiving an order differs from executing it."
+            ],
+            [
+              "Multilateral venue",
+              "Article 76: platform bringing together multiple third-party interests under system rules.",
+              "Regulated market, MTF/OTF or authorised DLT infrastructure, according to the operating model."
+            ],
+            [
+              "Placement / distribution",
+              "Article 79 placing where applicable. Factual marketing, advice and a public offer are separate questions.",
+              "Securities placement/underwriting, offer and fund-distribution rules as relevant."
+            ],
+            [
+              "Payment with EMTs",
+              "PSD2 scope and EBA guidance: identify payment/custody/transfer function; use own or authorised partner route as required.",
+              "Corporate treasury paying its own invoice is different from providing professional payment services to clients."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Articles 59/60 provide service-specific authorisation or qualified notification routes. An issuer route is not permission for every intermediary function. Own-account holder activity is not automatically a professional client service."
+        },
+        {
+          "type": "paragraph",
+          "text": "EBA opinions are supervisory advice, not statutory exemptions. Same-owner EMT withdrawals can still be payment services; a trade is not automatically subject to every payment permission. Outsourcing does not remove a CASP’s responsibility. [R28, R32–R33]"
+        }
+      ],
+      "sourceIds": [
+        "R04",
+        "R05",
+        "R06",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "R31",
+        "R32",
+        "R33",
+        "R49"
+      ]
+    },
+    "gold-ownership-case": {
+      "title": "Worked RWA example: allocated gold interest",
+      "intro": "Fictional mechanics, conditional on valid title and delivery rights. A one-gram token is not, by itself, an EU legal classification.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "OWNER + ISSUER",
+          "text": "GoldCo initially owns 100 g of allocated gold. Assume sale/register entries validly convey 1 g co-ownership per GOLD to holders; the gold remains vaulted."
+        },
+        {
+          "type": "callout",
+          "title": "DELIVERY OBLIGOR",
+          "text": "GoldCo undertakes delivery under the terms. The vault safeguards gold and executes valid release instructions; it does not guarantee GoldCo."
+        },
+        {
+          "type": "callout",
+          "title": "SUBSCRIPTION PROCEEDS",
+          "text": "Assume EUR100 per GOLD. A’s EUR10,000 pays the seller for the gold interests; the proceeds are not themselves a second gold reserve."
+        },
+        {
+          "type": "stage",
+          "title": "01  SUBSCRIPTION / ISSUE",
+          "text": "A pays EUR10,000 to GoldCo for 100 GOLD under the assumed sale and registration mechanics.",
+          "flows": [
+            {
+              "from": "GoldCo",
+              "to": "Investor A",
+              "movement": "100 GOLD"
+            },
+            {
+              "from": "Investor A",
+              "to": "GoldCo",
+              "movement": "EUR10,000 bank money"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Outstanding units: 100. Gold still vaulted: 100 g."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "02  GIFT / TRANSFER",
+          "text": "A gives B 20 GOLD through the legally effective entitlement register. No purchase-price leg.",
+          "flows": [
+            {
+              "from": "Investor A",
+              "to": "Investor B",
+              "movement": "20 GOLD / valid interest"
+            }
+          ],
+          "notes": [
+            {
+              "text": "A = 80; B = 20. Supply = 100; vaulted gold = 100 g."
+            },
+            {
+              "text": "The transfer does not relocate gold."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "03  SALE / EXCHANGE",
+          "text": "B sells 20 GOLD to C for an assumed EUR2,100; this does not exercise GoldCo’s delivery obligation.",
+          "flows": [
+            {
+              "from": "Investor B",
+              "to": "Investor C",
+              "movement": "20 GOLD"
+            },
+            {
+              "from": "Investor C",
+              "to": "Investor B",
+              "movement": "EUR2,100 price"
+            }
+          ],
+          "notes": [
+            {
+              "text": "B receives proceeds; C holds 20 units. Gold stays 100 g."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "04  EXERCISE DELIVERY RIGHT",
+          "text": "C requests delivery; GoldCo instructs the vault. Confirm 20 g delivery and settle/retire those 20 units.",
+          "flows": [
+            {
+              "from": "Investor C",
+              "to": "GoldCo",
+              "movement": "Claim"
+            },
+            {
+              "from": "GoldCo",
+              "to": "Vault",
+              "movement": "Release"
+            },
+            {
+              "from": "Vault",
+              "to": "Investor C",
+              "movement": "20 g physical delivery to C"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Closing: A 80 GOLD; C 20 g; vault and supply both 80."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "EU CLASSIFICATION GATE",
+          "text": "Direct property interest: confirm national property/transfer rules. Share or collective-investment unit: securities/fund regime. ART after exclusions: MiCA 16/36/37/39. An ART-to-EMT sale is not statutory redemption. [R01–R04, R13–R16, R42]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Token custody is optional across the case. A distributor, transfer provider, dealer or venue needs its own activity analysis. These invented numbers and assumed rights illustrate movements; they do not establish an authorised product or a validated title structure."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R19",
+        "R22",
+        "R42",
+        "R43",
+        "R47"
+      ],
+      "figure": {
+        "file": "gold-ownership.svg",
+        "sourcePage": 8,
+        "clip": [
+          58,
+          490,
+          2342,
+          1248
+        ],
+        "alt": "Allocated gold issue, gift, secondary sale and physical delivery",
+        "caption": "A holder transfer changes the recognised interest without relocating the vaulted gold."
+      }
+    },
+    "manufacturer-debt-case": {
+      "title": "Worked debt example: manufacturer note",
+      "intro": "A manufacturer funds its business through an unsecured note. Creditor changes do not move factory assets or repay the borrowing.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "ISSUER",
+          "text": "Manufacturer M creates 1,000 NOTE, each with EUR100 principal. Term: 12 months; 6% simple interest at maturity."
+        },
+        {
+          "type": "callout",
+          "title": "OBLIGOR",
+          "text": "M is also the debtor in this case. It owes principal and interest from its general assets/future payment capacity; there is no dedicated reserve."
+        },
+        {
+          "type": "callout",
+          "title": "AGENT / HOLDER",
+          "text": "A register records creditors; an optional paying agent routes M-funded payments. Neither agent nor token custodian is automatically guarantor."
+        },
+        {
+          "type": "stage",
+          "title": "01  ISSUE / FUNDING",
+          "text": "A subscribes for 1,000 NOTE. Assume the contract permits settlement in EUR-S EMTs; underlying note obligations are denominated in EUR.",
+          "flows": [
+            {
+              "from": "M: issuer",
+              "to": "Creditor A",
+              "movement": "1,000 NOTE"
+            },
+            {
+              "from": "Creditor A",
+              "to": "M: issuer",
+              "movement": "100,000 EUR-S funding"
+            }
+          ],
+          "notes": [
+            {
+              "text": "EUR100,000 debt outstanding; proceeds fund the business."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "02  ASSIGN / TRANSFER",
+          "text": "A gives B 100 NOTE through the assumed effective assignment/register process; no price leg.",
+          "flows": [
+            {
+              "from": "Creditor A",
+              "to": "Creditor B",
+              "movement": "100 NOTE / creditor rights"
+            }
+          ],
+          "notes": [
+            {
+              "text": "A = 900; B = 100. M still owes EUR100,000 principal."
+            },
+            {
+              "text": "M’s balance sheet and payment risk remain relevant."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "03  SECONDARY SALE",
+          "text": "B sells 100 NOTE to C for an assumed 9,900 EUR-S. Trade price is distinct from EUR10,000 principal.",
+          "flows": [
+            {
+              "from": "Creditor B",
+              "to": "Creditor C",
+              "movement": "100 NOTE"
+            },
+            {
+              "from": "Creditor C",
+              "to": "Creditor B",
+              "movement": "9,900 EUR-S price"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Supply stays 1,000. This sale does not repay M."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "04  MATURITY PAYMENT",
+          "text": "C receives 100 × EUR100 principal + EUR600 interest. M funds the agent; settle only C’s 100 entitlements in this snapshot.",
+          "flows": [
+            {
+              "from": "M: obligor",
+              "to": "Agent",
+              "movement": "Funds"
+            },
+            {
+              "from": "Agent",
+              "to": "Creditor C",
+              "movement": "10,600 EUR-S paid to C under the contract"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Cancel settled 100 NOTE. A’s 900 remain pending payout."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "EU PERMISSIONS: TWO INSTRUMENTS IN ONE TRANSACTION",
+          "text": "If NOTE is a transferable security, MiFID/offer rules apply and NOTE is outside MiCA. Its EUR-S payment leg remains an EMT with its own provider/payment rules. An SPV variant would require separate issuer-to-holder and borrower-to-SPV obligation records. [R01, R03–R06, R09–R10, R19, R21]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Interest calculation: 100 × EUR100 × 6% × 1 year = EUR600. Fictional terms and full performance assumed; fees and taxes omitted. A note payment in EMTs requires valid contractual denomination, conversion and discharge rules. No reserve is inferred from the token label."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10",
+        "R19",
+        "R21",
+        "R22",
+        "R31"
+      ],
+      "figure": {
+        "file": "manufacturer-debt.svg",
+        "sourcePage": 9,
+        "clip": [
+          58,
+          490,
+          2342,
+          1248
+        ],
+        "alt": "Manufacturer note funding, creditor transfer, secondary sale and maturity payment",
+        "caption": "The note claim and the EUR-S payment leg have separate rights and permission requirements."
+      }
+    },
+    "emt-payment-case": {
+      "title": "Worked EMT example: supplier payment",
+      "intro": "Fictional EUR-S EMT: 10,000 units issued, 2,000 used for an invoice, later sold, then redeemed. Bank money and token balances are separate.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "ISSUER + OBLIGOR",
+          "text": "Issuer E is the EMT creator and redemption debtor. Assume EUR1 per EUR-S and all-cash safeguarded backing for the arithmetic."
+        },
+        {
+          "type": "callout",
+          "title": "OWNER / CUSTODY",
+          "text": "The legal reserve/account holder and safeguards are documented. Bank R holds funds; token custody is self-managed or separately appointed."
+        },
+        {
+          "type": "callout",
+          "title": "COMMERCIAL PARTIES",
+          "text": "Treasury A owes Supplier B a EUR2,000 invoice. B accepts 2,000 EUR-S as discharge under their agreement. Holder C later buys those same units."
+        },
+        {
+          "type": "stage",
+          "title": "01  FUNDED ISSUE",
+          "text": "A transfers EUR10,000 bank money to E’s designated safeguarded account; E issues 10,000 EUR-S at par.",
+          "flows": [
+            {
+              "from": "Treasury A",
+              "to": "Issuer E",
+              "movement": "EUR10,000 bank funding"
+            },
+            {
+              "from": "Issuer E",
+              "to": "Treasury A",
+              "movement": "10,000 new EUR-S"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Units 10,000 | issuer obligation EUR10,000 | cash EUR10,000."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "02  PAYMENT: ONE EXISTING TOKEN",
+          "text": "A pays B’s invoice with existing EUR-S. No new token or different token is required in return.",
+          "flows": [
+            {
+              "from": "Treasury A",
+              "to": "Supplier B",
+              "movement": "2,000 EUR-S / invoice"
+            }
+          ],
+          "notes": [
+            {
+              "text": "A = 8,000; B = 2,000. Invoice settled as agreed."
+            },
+            {
+              "text": "Units / total issuer obligation / reserve stay 10,000."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "03  LATER SALE: EXCHANGE",
+          "text": "B sells 2,000 EUR-S to C for EUR2,000 bank money. This is a separate event from A’s invoice payment.",
+          "flows": [
+            {
+              "from": "Supplier B",
+              "to": "Holder C",
+              "movement": "2,000 existing EUR-S"
+            },
+            {
+              "from": "Holder C",
+              "to": "Supplier B",
+              "movement": "EUR2,000 bank price"
+            }
+          ],
+          "notes": [
+            {
+              "text": "C now holds the issuer claim; E’s reserve stays EUR10,000."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "04  REDEMPTION: ISSUER PERFORMS",
+          "text": "C returns 2,000 EUR-S; E arranges EUR2,000 bank payout to C under Article 49, then reconciles rights and retirement.",
+          "flows": [
+            {
+              "from": "Holder C",
+              "to": "Issuer E",
+              "movement": "Return"
+            },
+            {
+              "from": "Issuer E",
+              "to": "Bank R",
+              "movement": "Order"
+            },
+            {
+              "from": "Bank R",
+              "to": "Holder C",
+              "movement": "EUR2,000 bank payout to C"
+            }
+          ],
+          "notes": [
+            {
+              "text": "Final: units 8,000 | total obligation EUR8,000 | cash EUR8,000."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "BURN BEFORE PAYOUT LEAVES AN UNPAID CLAIM",
+          "text": "Interim state: units 8,000 + unpaid redemption EUR2,000 = total obligation EUR10,000, with EUR10,000 cash still backing it. Only confirmed payout removes the pending amount. Burning alone does not prove performance."
+        },
+        {
+          "type": "paragraph",
+          "text": "EU: issuer Articles 48/49/54; client custody/transfer Articles 59/60/75/82; principal exchange, agency or venue permissions depend on who trades. EMT payment activity needs PSD2/Article 70(4) assessment. The all-cash example simplifies the actual safeguarding/investment rules."
+        }
+      ],
+      "sourceIds": [
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R27",
+        "R31",
+        "R32",
+        "R33",
+        "R49"
+      ],
+      "figure": {
+        "file": "emt-payment.svg",
+        "sourcePage": 10,
+        "clip": [
+          58,
+          490,
+          2342,
+          1248
+        ],
+        "alt": "EUR-S issuance, supplier invoice payment, secondary sale and bank-EUR redemption",
+        "caption": "The issuer reserve remains in place through payment and sale; confirmed redemption uses backing."
+      }
+    },
+    "spv-claims-and-ownership": {
+      "title": "SPV debt: separate issuer and underlying obligor",
+      "intro": "Fictional EU on-lending structure: 1,000 SPV-NOTE at EUR1,000; one year; notes pay 6%, while the underlying unsecured loan pays 7%.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "ISSUER: FINANCE SPV",
+          "text": "Issues SPV-NOTE and owes note payments under Contract N. It owns the loan receivable under Contract L. Recourse is limited by the assumed note terms."
+        },
+        {
+          "type": "callout",
+          "title": "UNDERLYING OBLIGOR: OPERATINGCO",
+          "text": "Borrows EUR1 million from the SPV under Contract L, buys equipment, and owes loan principal plus 7% interest to the SPV. It does not issue SPV-NOTE."
+        },
+        {
+          "type": "callout",
+          "title": "OPTIONAL SERVICE PROVIDERS",
+          "text": "A paying agent routes SPV-funded payments; a token custodian may control holder access. Neither becomes the note debtor or guarantees the borrower."
+        },
+        {
+          "type": "heading",
+          "text": "TWO CONTRACTS / TWO CREDITOR-DEBTOR RELATIONSHIPS"
+        },
+        {
+          "type": "flows",
+          "rows": [
+            {
+              "from": "Current noteholders / A and C",
+              "to": "Finance SPV / Issuer + note obligor",
+              "movement": "Contract N: note claim"
+            },
+            {
+              "from": "Finance SPV / Issuer + note obligor",
+              "to": "OperatingCo / Underlying loan obligor",
+              "movement": "Contract L: loan claim"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Noteholders claim against the SPV: EUR1,000,000 principal + EUR60,000 interest in aggregate."
+        },
+        {
+          "type": "paragraph",
+          "text": "The SPV claims against OperatingCo: EUR1,000,000 principal + EUR70,000 interest."
+        },
+        {
+          "type": "callout",
+          "title": "THE ROLE DISTINCTION",
+          "text": "Finance SPV is different from the underlying borrower/obligor. It nevertheless remains the legal obligor under its own notes. Investors do not automatically receive a direct claim against OperatingCo, ownership of the SPV loan, or title to its equipment."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Party",
+            "What it owns",
+            "What it owes / holder-right boundary"
+          ],
+          "rows": [
+            [
+              "OperatingCo",
+              "Owns the equipment and operating business.",
+              "Owes the loan to Finance SPV. The loan is unsecured: no equipment lien, pledge or investor ownership is assumed."
+            ],
+            [
+              "Finance SPV",
+              "Owns the EUR1m loan receivable; after on-lending, its simplified cash balance is zero.",
+              "Owes the notes. The receivable is an asset supporting performance; it is not a prefunded cash reserve or an automatic security interest for holders."
+            ],
+            [
+              "Noteholders A / C",
+              "Own SPV-NOTE and the rights defined by Contract N.",
+              "Limited recourse against the SPV under the assumed terms. No direct borrower covenant, guarantee, assignment or security is assumed."
+            ],
+            [
+              "SPV shareholder",
+              "Owns SPV equity, separate from the notes.",
+              "Receives residual value only after the assumed costs and note claims are paid. No shareholder guarantee is assumed."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The SPV is a legal entity, not a promise of bankruptcy protection or repayment certainty. Setup funding/costs are separately provided and omitted; there is one note class, no collateral package and no tranching assumed. National contract, lending and insolvency rules still need a concrete product review."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R50"
+      ],
+      "figure": {
+        "file": "spv-claims.svg",
+        "sourcePage": 11,
+        "clip": [
+          58,
+          490,
+          2342,
+          775
+        ],
+        "alt": "Noteholder claim against Finance SPV and separate SPV loan claim against OperatingCo",
+        "caption": "Contract N creates the note claim; Contract L creates the SPV’s separate loan claim."
+      }
+    },
+    "spv-repayment-flows": {
+      "title": "SPV debt: funding, transfer and repayment flows",
+      "intro": "All cash legs below use bank EUR. The token records a note claim; the borrower owns equipment, while the SPV owns the loan receivable.",
+      "blocks": [
+        {
+          "type": "stage",
+          "title": "01  ISSUE, FUND AND ON-LEND",
+          "text": "A subscribes EUR1m; SPV issues 1,000 NOTE, then lends EUR1m to OperatingCo. OperatingCo pays the equipment vendor.",
+          "flows": [
+            {
+              "from": "Investor A",
+              "to": "Finance SPV",
+              "movement": "EUR1,000,000 subscription"
+            },
+            {
+              "from": "Finance SPV",
+              "to": "Investor A",
+              "movement": "1,000 SPV-NOTE"
+            }
+          ],
+          "notes": [
+            {
+              "text": "SPV: loan asset EUR1m / note principal EUR1m; cash EUR0."
+            }
+          ]
+        },
+        {
+          "type": "stage",
+          "title": "02  TRANSFER / 03  SECONDARY SALE",
+          "text": "First A gives B 100 NOTE under valid transfer rules. Then B sells them to C for an assumed EUR99,000.",
+          "flows": [
+            {
+              "from": "Seller B",
+              "to": "Buyer C",
+              "movement": "100 existing NOTE"
+            },
+            {
+              "from": "Buyer C",
+              "to": "Seller B",
+              "movement": "EUR99,000 price"
+            }
+          ],
+          "notes": [
+            {
+              "text": "A holds 900; C holds 100. SPV loan and total debt do not move."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "04  MATURITY: BORROWER PAYS SPV; SPV PERFORMS ITS NOTES"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assume full performance and the cash priority shown below. Both debt contracts must be reconciled; the loan payment and note payment are separate discharges."
+        },
+        {
+          "type": "flows",
+          "rows": [
+            {
+              "from": "OperatingCo / Loan debtor",
+              "to": "Finance SPV / Note issuer / debtor",
+              "movement": "EUR1,070,000"
+            },
+            {
+              "from": "Finance SPV / Note issuer / debtor",
+              "to": "Current noteholders / A: 900 / C: 100",
+              "movement": "EUR1,060,000"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Optional paying agent acts on the SPV’s instruction. A receives EUR954,000; C receives EUR106,000. Fees and shareholder residual are separate outflows below."
+        },
+        {
+          "type": "heading",
+          "text": "ASSUMED SPV CASH PRIORITY / BANK EUR"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cash event",
+            "EUR flow",
+            "Cash left"
+          ],
+          "rows": [
+            [
+              "Loan received",
+              "+1,070,000",
+              "1,070,000"
+            ],
+            [
+              "Agreed fees / costs",
+              "−5,000",
+              "1,065,000"
+            ],
+            [
+              "Note interest (6%)",
+              "−60,000",
+              "1,005,000"
+            ],
+            [
+              "Note principal",
+              "−1,000,000",
+              "5,000"
+            ],
+            [
+              "Shareholder residual",
+              "−5,000",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "SHORTFALL CASE: NO EXTRA GUARANTEE",
+          "text": "If only EUR800,000 is recovered from the borrower, assume EUR5,000 priority costs: EUR795,000 remains for EUR1,060,000 of note claims.\nThe shortfall is EUR265,000; shareholder residual is zero. Allocation and any final extinguishment follow the note terms and mandatory law.\nThe SPV/authorised representative pursues its borrower claim. Noteholders do not automatically enforce directly against OperatingCo or seize equipment. Limited recourse does not itself create security."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retirement follows settlement of the note entitlement; token burning alone does not prove repayment. EU transferable securities fall outside MiCA and require securities/offer and relevant service analysis. SPV status is not an activity licence; other lending, fund or securitisation rules depend on the structure."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R50"
+      ],
+      "figure": {
+        "file": "spv-repayment.svg",
+        "sourcePage": 12,
+        "clip": [
+          58,
+          248,
+          2342,
+          1005
+        ],
+        "alt": "SPV subscription, creditor circulation, borrower repayment and noteholder payments",
+        "caption": "The borrower pays EUR1,070,000 to the SPV; noteholders receive EUR1,060,000 after the stated costs."
+      }
+    },
+    "permission-gates-and-evidence": {
+      "title": "Permission gates and completion evidence",
+      "intro": "Regulatory authority, transaction eligibility, client mandate and technical access concern different relationships. Evidence connects them to instruments, entities and events.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Event",
+            "Permission and authority analysis",
+            "Evidence of completion"
+          ],
+          "rows": [
+            [
+              "01  Issue / distribute",
+              "Issuer status; offer/admission documents; placement and custody functions; investor eligibility.",
+              "Named issuer/obligor; governing terms; confirmed funding/title; allocation; recognised holder; backing reconciliation."
+            ],
+            [
+              "02  Transfer / pay",
+              "Own-account versus client service; transfer/payment route; consent, eligibility, sanctions and Travel Rule scope.",
+              "Authorised instruction; address/client-account change; legal entitlement update; agreed invoice discharge where relevant."
+            ],
+            [
+              "03  Trade / exchange",
+              "Principal, agency, routing or venue role; instrument-specific service permission; separate payment leg.",
+              "Agreed price and counterparty; both legs; recognised entitlement; failed-leg handling; final settlement evidence."
+            ],
+            [
+              "04  Perform / redeem",
+              "Obligor’s lawful performance route; valuation; authority to release assets/funds; applicable holder rights.",
+              "Request; entitlement; lock/return; pending payout; confirmed funds/delivery; settled liability; retirement and reserve update."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "CROSS-CUTTING DUTIES",
+          "text": "AML, sanctions and transfer information depend on scope and provider. Pure P2P without a CASP is outside the crypto-transfer part of the TFR; CASP/self-hosted transfers are not generally exempt. DORA applies to in-scope entities; GDPR/data minimisation remain relevant. [R37, R39, R40]"
+        },
+        {
+          "type": "callout",
+          "title": "EU RESEARCH CLOCK: 25 DECEMBER 2026",
+          "text": "MiCA’s maximum CASP grandfathering ended 1 July 2026. EBA’s general no-action transition ended 2 March 2026; later treatment is conditional. AMLR general application is 10 July 2027, while existing AML duties still matter. [R29, R32, R33, R38]"
+        },
+        {
+          "type": "callout",
+          "title": "PAYMENT REFORM: ADOPTION AND APPLICATION DATES",
+          "text": "Parliament records December 2026 PSD3/PSR signing events. Final L-series publication and exact commencement dates were not verified at the research cut-off. Signing does not establish immediate general application. The payment-services analysis uses PSD2 and EBA opinions, with reform progress considered separately. [R31, R34–R36]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scope: EU-level instrument and activity analysis. National property, securities, insolvency and contract law can determine the effectiveness of rights and transfers. Product classification and current provider permissions depend on the actual documents, entities and operating facts."
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "R19",
+        "R20",
+        "R21",
+        "R27",
+        "R29",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R38",
+        "R39",
+        "R40",
+        "R43"
+      ]
+    },
+    "source-register-1": {
+      "title": "Source register: part 1",
+      "intro": "Primary legal and institutional references, with provision locators and legal-status notes.",
+      "sourceIds": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23"
+      ],
+      "blocks": [],
+      "sourceRegister": true
+    },
+    "source-register-2": {
+      "title": "Source register: part 2",
+      "intro": "Primary legal and institutional references, with provision locators and legal-status notes.",
+      "sourceIds": [
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "R29",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R38",
+        "R39",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R47",
+        "R48",
+        "R49",
+        "R50"
+      ],
+      "blocks": [],
+      "sourceRegister": true
+    }
+  }
+}

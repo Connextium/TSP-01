@@ -14,3 +14,67 @@
 .combined-sheet-link{font:14px/1.5 system-ui,sans-serif}
 @media(max-width:900px){.combined-report .forum-toc-links{max-height:48vh}.combined-report .forum-pdf iframe{height:75dvh;min-height:480px}}
 @media(max-width:520px){.combined-actions{gap:8px}.combined-actions .forum-button{flex:1}.combined-report .forum-heading .r-title{font-size:26px}}
+
+/* Complete illustrations reader: monochrome surfaces with restrained blue accents. */
+body.lifecycle-illustrations-page{--ink:#171717;--sub:#525252;--paper:#fff;--white:#fff;--edge:#dedede;background:#fff;color:#171717}
+.lifecycle-illustrations-page .site-header{background:rgba(255,255,255,.98);border-color:#dedede}
+.lifecycle-illustrations-page .logo,.lifecycle-illustrations-page .nav a,.lifecycle-illustrations-page .nav summary,.lifecycle-illustrations-page .connect-menu summary{color:#171717}
+.lifecycle-illustrations-page .drop-panel{background:#fff;border-color:#dedede}
+.lifecycle-illustrations-page .drop-panel a{border-color:#eee}
+.lifecycle-illustrations-page .drop-panel a:hover{background:#f5f5f5}
+.lifecycle-illustrations-page .nav .reports-nav-link[aria-current="page"]{color:#171717;border-color:#1763b2}
+.lifecycle-illustrations-page .forum-heading,.lifecycle-illustrations-page .forum-section,.lifecycle-illustrations-page .forum-toc{border-color:#dedede}
+.lifecycle-illustrations-page .forum-heading .r-title,.lifecycle-illustrations-page .forum-section h2,.lifecycle-illustrations-page .forum-section h3,.lifecycle-illustrations-page .forum-section strong,.lifecycle-illustrations-page .forum-toc-title{color:#171717}
+.lifecycle-illustrations-page .combined-lead,.lifecycle-illustrations-page .combined-guide-intro,.lifecycle-illustrations-page .forum-report-meta,.lifecycle-illustrations-page .forum-toc-group,.lifecycle-illustrations-page .forum-section p{color:#525252}
+.lifecycle-illustrations-page .forum-back,.lifecycle-illustrations-page .forum-breadcrumb,.lifecycle-illustrations-page .forum-citation,.lifecycle-illustrations-page .combined-sheet-link,.lifecycle-illustrations-page .combined-guide-intro a{color:#1763b2}
+.lifecycle-illustrations-page .forum-toc-link{color:#525252;font-size:13px;line-height:1.35}
+.lifecycle-illustrations-page .forum-toc-link small{color:#737373}
+.lifecycle-illustrations-page .forum-toc-link:hover{background:#f5f5f5;color:#171717}
+.lifecycle-illustrations-page .forum-toc-link[aria-current="location"]{border-color:#1763b2;background:#f2f6fb;color:#171717}
+.lifecycle-illustrations-page .forum-button,.lifecycle-illustrations-page .forum-view-switch,.lifecycle-illustrations-page .forum-toc-toggle{border-color:#d4d4d4;color:#171717}
+.lifecycle-illustrations-page .forum-button:hover,.lifecycle-illustrations-page .forum-view-switch button:hover:not([aria-pressed="true"]){background:#f5f5f5}
+.lifecycle-illustrations-page .forum-view-switch button{color:#525252}
+.lifecycle-illustrations-page .forum-view-switch button+button{border-color:#d4d4d4}
+.lifecycle-illustrations-page .forum-view-switch button[aria-pressed="true"]{background:#171717;color:#fff}
+.lifecycle-illustrations-page .forum-section{margin-bottom:26px;padding-bottom:24px}
+.lifecycle-illustrations-page .forum-section h2{font-size:25px;margin-bottom:14px}
+.lifecycle-illustrations-page .forum-section>h3{font:600 15px/1.45 system-ui,sans-serif;letter-spacing:.01em;margin:20px 0 10px}
+.lifecycle-illustrations-page .forum-section p,.lifecycle-illustrations-page .combined-guide-intro{font:14px/1.6 system-ui,sans-serif;margin-bottom:10px}
+.lifecycle-illustrations-page .combined-guide-intro{margin-bottom:22px}
+.lifecycle-illustrations-page .forum-table-wrap{margin:14px 0;border-color:#dedede;background:#fff}
+.lifecycle-illustrations-page .forum-table-wrap table{border-collapse:collapse;min-width:660px;font:13px/1.55 system-ui,sans-serif}
+.lifecycle-illustrations-page .forum-table-wrap td,.lifecycle-illustrations-page .forum-table-wrap th{font:13px/1.55 system-ui,sans-serif;padding:9px 11px;border-bottom:1px solid #e5e5e5;color:#262626;vertical-align:top;overflow-wrap:anywhere}
+.lifecycle-illustrations-page .forum-table-wrap thead th{background:#f3f3f3;font-weight:650;color:#171717;text-align:left}
+.lifecycle-illustrations-page .forum-table-wrap tbody th{background:transparent;font-weight:600;text-align:left;min-width:130px}
+.lifecycle-illustrations-page .forum-table-wrap tbody tr:nth-child(even){background:#fafafa}
+.lifecycle-illustrations-page .combined-callouts,.lifecycle-illustrations-page .combined-stages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.lifecycle-illustrations-page .combined-callout,.lifecycle-illustrations-page .combined-stage{min-width:0;padding:14px 15px;border:1px solid #e2e2e2;background:#fff}
+.lifecycle-illustrations-page .combined-callout{border-left:2px solid #1763b2;background:#fafafa}
+.lifecycle-illustrations-page .combined-callout:last-child:nth-child(odd){grid-column:1/-1}
+.lifecycle-illustrations-page .combined-callout h3,.lifecycle-illustrations-page .combined-stage h3{font:650 13px/1.45 system-ui,sans-serif;margin:0 0 8px;letter-spacing:.015em}
+.lifecycle-illustrations-page .combined-callout p:last-child,.lifecycle-illustrations-page .combined-stage p:last-child{margin-bottom:0}
+.lifecycle-illustrations-page .combined-flow-table table{min-width:380px;table-layout:fixed}
+.lifecycle-illustrations-page .combined-flow-table th:nth-child(1),.lifecycle-illustrations-page .combined-flow-table th:nth-child(2){width:27%;min-width:0}
+.lifecycle-illustrations-page .combined-flow-table td{min-width:0}
+.lifecycle-illustrations-page .combined-flow-table td,.lifecycle-illustrations-page .combined-flow-table th{font-size:12px;padding:7px 8px}
+.lifecycle-illustrations-page .combined-stage .combined-permission{font-size:12px;line-height:1.5;border-top:1px solid #e5e5e5;padding-top:8px;margin-top:10px}
+.lifecycle-illustrations-page .forum-section .combined-section-sources{font-size:12px;margin-top:15px;color:#737373}
+.lifecycle-illustrations-page .combined-diagram{background:#fff;border-color:#dedede;padding:10px;margin:16px 0 20px}
+.lifecycle-illustrations-page .combined-diagram-scroll{overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin}
+.lifecycle-illustrations-page .combined-diagram img{width:100%;height:auto;max-height:none;object-fit:contain}
+.lifecycle-illustrations-page .combined-diagram-hint{display:none}
+.lifecycle-illustrations-page .combined-diagram figcaption{font:12px/1.5 system-ui,sans-serif;color:#737373;margin-top:8px}
+.lifecycle-illustrations-page .combined-diagram figcaption a{color:#1763b2;text-decoration:underline;text-underline-offset:2px;margin-left:6px;white-space:nowrap}
+.lifecycle-illustrations-page .forum-sources li{border-color:#e5e5e5;scroll-margin-top:calc(var(--forum-header-offset) + 18px)}
+.lifecycle-illustrations-page .forum-sources li a{color:#1763b2;font-size:14px;line-height:1.5}
+.lifecycle-illustrations-page .forum-source-id,.lifecycle-illustrations-page .forum-sources .forum-source-status{color:#737373;font-size:12px}
+.lifecycle-illustrations-page .forum-sources li p{font-size:13px}
+.lifecycle-illustrations-page .forum-pdf-help{color:#525252}
+.lifecycle-illustrations-page .forum-pdf iframe{border-color:#dedede;background:#f5f5f5}
+.lifecycle-illustrations-page .r-footer{background:#111;color:#e5e5e5}
+.lifecycle-illustrations-page .r-footer .copy,.lifecycle-illustrations-page .r-footer a{color:#d4d4d4}
+.lifecycle-illustrations-page :focus-visible{outline:2px solid #1763b2;outline-offset:3px}
+@media(max-width:1100px){.lifecycle-illustrations-page .combined-stages{grid-template-columns:1fr}.lifecycle-illustrations-page .combined-flow-table table{min-width:360px}}
+@media(max-width:900px){.lifecycle-illustrations-page .combined-diagram img{min-width:1050px}.lifecycle-illustrations-page .combined-diagram-hint{display:inline}}
+@media(max-width:600px){.lifecycle-illustrations-page .combined-callouts{grid-template-columns:1fr}.lifecycle-illustrations-page .combined-callout,.lifecycle-illustrations-page .combined-stage{padding:12px}.lifecycle-illustrations-page .combined-flow-table table{min-width:340px}.lifecycle-illustrations-page .forum-section h2{font-size:23px}.lifecycle-illustrations-page .forum-toc-group{font-size:12px}.lifecycle-illustrations-page .combined-diagram{padding:8px}}
+@media print{.lifecycle-illustrations-page .combined-diagram img,.lifecycle-illustrations-page .forum-table-wrap table{min-width:0}.lifecycle-illustrations-page .combined-diagram-hint{display:none}.lifecycle-illustrations-page .combined-callouts,.lifecycle-illustrations-page .combined-stages{display:block}.lifecycle-illustrations-page .combined-callout,.lifecycle-illustrations-page .combined-stage{break-inside:avoid;margin:10px 0}}

@@ -46,9 +46,9 @@ After editing the forum Markdown or source register, regenerate its static pages
 
 ## Chapter 01 / Combined visual reference
 
-`/reports/tokenization/rights-lifecycle-eu-framework/` opens in its compact HTML reading guide, with left-hand navigation, an optional view of the unchanged 15-sheet combined second-edition PDF, PDF download and a link to the EU Reference in Forums. Its Chapter 01 entry is appended inside **Extensible Research Structure**, after the three existing study cards. The Reports library also lists it under Chapter 01.
+`/reports/tokenization/rights-lifecycle-eu-framework/` opens in its complete compact HTML reading view, with eight vector diagrams, all four worked cases, native HTML flow and reference tables, left-hand navigation, an optional view of the unchanged 15-sheet combined second-edition PDF, PDF download and a link to the EU Reference in Forums. Its Chapter 01 entry is appended inside **Extensible Research Structure**, after the three existing study cards. The Reports library also lists it under Chapter 01. The page uses white surfaces and black/grey text with blue reserved for links, selection markers and diagram accents.
 
-The publication manifest and guide are in `content/reports/tokenisation-combined-edition-2.json`. Regenerate the page and indexes with `python3 scripts/build-combined-token-reference.py`, then run `npm run build`. Visual references use sheet mappings and a PDF checksum rather than the section schema used by full research studies.
+The publication manifest is in `content/reports/tokenisation-combined-edition-2.json`; the complete HTML content and diagram crop mappings are in `content/reports/tokenisation-combined-edition-2-html.json`. Regenerate the page and indexes with `python3 scripts/build-combined-token-reference.py`, then run `npm run build`. Use `--export-diagrams` to regenerate the monochrome/blue SVGs from the checksum-verified PDF; this needs PyMuPDF and does not modify the PDF. Visual references use sheet mappings and a PDF checksum rather than the section schema used by full research studies.
 
 The companion page is titled **Tokenisation Cases and Lifecycle Illustrations**; its existing URL and original PDF are retained.
 
