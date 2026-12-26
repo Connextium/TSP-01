@@ -1,0 +1,46 @@
+/* Shared report palette; typography, spacing and Contents layouts stay in forums.css. */
+body.token-report-theme{--ink:#171717;--sub:#525252;--faint:#737373;--paper:#fff;--white:#fff;--edge:#dedede;--teal:#1763b2;--sage:#737373;--amber:#737373;background:#fff;color:#171717}
+.token-report-theme .site-header{background:rgba(255,255,255,.98);border-color:#dedede}
+.token-report-theme .logo,.token-report-theme .logo-title,.token-report-theme .nav a,.token-report-theme .nav summary,.token-report-theme .connect-menu summary{color:#171717}
+.token-report-theme .logo-programme,.token-report-theme .drop-label{color:#737373}
+.token-report-theme .eyeb{color:#737373}
+.token-report-theme .connect-menu summary{border-color:#d4d4d4}
+.token-report-theme .drop-panel{background:#fff;border-color:#dedede}
+.token-report-theme .drop-panel a{border-color:#eee}
+.token-report-theme .drop-panel a:hover{background:#f5f5f5}
+.token-report-theme .nav .reports-nav-link[aria-current="page"],.token-report-theme .nav .forums-nav-link[aria-current="page"]{color:#171717;border-color:#1763b2}
+.token-report-theme .r-title,.token-report-theme .forum-section h2,.token-report-theme .forum-section h3,.token-report-theme .forum-section strong,.token-report-theme .forum-toc-title,.token-report-theme .forum-category-head h2,.token-report-theme .forum-paper-card h3{color:#171717}
+.token-report-theme .forum-heading,.token-report-theme .forum-section,.token-report-theme .forum-toc{border-color:#dedede}
+.token-report-theme .forum-lead,.token-report-theme .combined-lead,.token-report-theme .forum-report-meta,.token-report-theme .forum-toc-group,.token-report-theme .forum-section p,.token-report-theme .forum-category-head>span,.token-report-theme .forum-paper-card>p{color:#525252}
+.token-report-theme .forum-back,.token-report-theme .forum-breadcrumb,.token-report-theme .forum-citation,.token-report-theme .forum-section p a,.token-report-theme .forum-sources li a{color:#1763b2}
+.token-report-theme .forum-toc-link,.token-report-theme .forum-hub-toc>a{color:#525252}
+.token-report-theme .forum-toc-link small{color:#737373}
+.token-report-theme .forum-toc-link:hover,.token-report-theme .forum-hub-toc>a:hover{background:#f5f5f5;color:#171717}
+.token-report-theme .forum-toc-link[aria-current="location"],.token-report-theme .forum-hub-toc>a[aria-current]{border-color:#1763b2;background:#f2f6fb;color:#171717}
+.token-report-theme .forum-button,.token-report-theme .forum-view-switch,.token-report-theme .forum-toc-toggle{border-color:#d4d4d4;color:#171717}
+.token-report-theme .forum-button:hover,.token-report-theme .forum-view-switch button:hover:not([aria-pressed="true"]){background:#f5f5f5}
+.token-report-theme .forum-view-switch button{color:#525252}
+.token-report-theme .forum-view-switch button+button{border-color:#d4d4d4}
+.token-report-theme .forum-view-switch button[aria-pressed="true"],.token-report-theme .forum-button.primary{background:#171717;color:#fff;border-color:#171717}
+.token-report-theme .forum-button.primary:hover{background:#333}
+.token-report-theme .forum-table-wrap{border-color:#dedede;background:#fff}
+.token-report-theme .forum-table-wrap th{background:#f3f3f3;color:#171717}
+.token-report-theme .forum-table-wrap td{color:#262626}
+.token-report-theme .forum-table-wrap td:first-child{color:#171717}
+.token-report-theme .forum-table-wrap th,.token-report-theme .forum-table-wrap td{border-color:#e5e5e5}
+.token-report-theme .forum-table-wrap tbody tr:nth-child(even){background:#fafafa}
+.token-report-theme .forum-figure{background:#fff;border-color:#dedede}
+.token-report-theme .forum-figure figcaption,.token-report-theme .forum-source-id,.token-report-theme .forum-sources .forum-source-status{color:#737373}
+.token-report-theme .forum-sources li{border-color:#e5e5e5}
+.token-report-theme .forum-pdf-help{color:#525252}
+.token-report-theme .forum-pdf-help a{color:#1763b2}
+.token-report-theme .forum-pdf iframe{border-color:#dedede;background:#f5f5f5}
+.token-report-theme .forum-paper-card{background:#fff;border-color:#dedede}
+.token-report-theme .forum-paper-label,.token-report-theme .forum-paper-facts dt{color:#737373}
+.token-report-theme .forum-paper-topics span{border-color:#dedede;color:#525252}
+.token-report-theme .forum-paper-facts{border-color:#dedede}
+.token-report-theme .forum-paper-facts dd{color:#262626}
+.token-report-theme .r-footer{background:#111;color:#e5e5e5}
+.token-report-theme .r-footer .copy,.token-report-theme .r-footer a{color:#d4d4d4}
+.token-report-theme .r-footer .eyeb{color:#a3a3a3}
+.token-report-theme :focus-visible{outline:2px solid #1763b2;outline-offset:3px}

@@ -7,6 +7,7 @@ import shutil
 import hashlib
 import argparse
 import xml.etree.ElementTree as ET
+from report_theme import monochrome_svg
 
 ROOT=Path(__file__).resolve().parents[1]
 PUBLIC=ROOT/'public'
@@ -87,7 +88,11 @@ def main():
             sheet.show_pdf_page(sheet.rect,doc,index,clip=box)
             svg=sheet.get_svg_image(text_as_path=True)
             svg=svg.replace('version="1.1"',f'version="1.1" role="img" aria-label="{escape(description)}"',1)
-            (ASSETS/filename).write_text(svg)
+            (ASSETS/filename).write_text(monochrome_svg(svg))
+
+    for filename in ['claims-and-custody.svg', 'eu-instrument-classification.svg', 'spv-obligation-chains.svg']:
+        path = ASSETS / filename
+        path.write_text(monochrome_svg(path.read_text()))
 
     home=(PUBLIC/'index.html').read_text()
     header=re.search(r'<header class="site-header">.*?</header>',home,re.S)[0]
@@ -97,8 +102,8 @@ def main():
     header=re.sub(r'(<a href="/forums/"[^>]*)(>)',lambda m:m[1]+' aria-current="page"'+m[2] if 'aria-current' not in m[1] else m[0],header)
     def wrap(title,description,body,script=''):
         return f'''<!doctype html>
-<html lang="en" class="forums-document"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f7f3"><meta name="description" content="{escape(description)}"><title>{escape(title)} — TSP-01</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/forums/forums.css"><link rel="canonical" href="https://tsp01.connextium.xyz{REPORT_ROUTE if script else '/forums/'}"></head>
-<body class="forums-page"><a class="forum-skip" href="#forum-main">Skip to content</a>{header}{body}{footer}{script}</body></html>'''
+<html lang="en" class="forums-document"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{escape(description)}"><title>{escape(title)} — TSP-01</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/forums/forums.css"><link rel="stylesheet" href="/forums/reader-theme.css"><link rel="canonical" href="https://tsp01.connextium.xyz{REPORT_ROUTE if script else '/forums/'}"></head>
+<body class="forums-page token-report-theme"><a class="forum-skip" href="#forum-main">Skip to content</a>{header}{body}{footer}{script}</body></html>'''
 
     pdf_url=REPORT_ROUTE+'assets/'+PDF_NAME
     landing=f'''
