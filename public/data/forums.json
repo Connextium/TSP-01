@@ -1,0 +1,152 @@
+{
+  "publications": [
+    {
+      "category": "EU Reference",
+      "title": "Token purpose, rights, movement and permissions",
+      "edition": 2,
+      "researchCutoff": "2026-12-25",
+      "url": "/forums/eu-reference/token-framework/",
+      "pdf": "/forums/eu-reference/token-framework/assets/TSP_01_Token_Framework_EU_Research_Report_2026-12-25_Edition_2.pdf",
+      "pdfPages": 30,
+      "sourceCount": 50,
+      "pdfSha256": "89aed721470dd102980e40144327f36d6138369c23a1e2d858152309048b45b3",
+      "contents": [
+        {
+          "id": "executive-assessment",
+          "title": "Executive assessment",
+          "page": 1
+        },
+        {
+          "id": "section-1",
+          "title": "1. Scope, evidence and the regulatory clock",
+          "page": 2
+        },
+        {
+          "id": "section-2",
+          "title": "2. The analytical framework",
+          "page": 3
+        },
+        {
+          "id": "section-3",
+          "title": "3. Rights: payment claims and ownership can overlap",
+          "page": 4
+        },
+        {
+          "id": "section-4",
+          "title": "4. Backing and sources of performance",
+          "page": 5
+        },
+        {
+          "id": "section-5",
+          "title": "5. Actors and obligation chains",
+          "page": 6
+        },
+        {
+          "id": "section-6",
+          "title": "6. Custody, legal title and recognised entitlement",
+          "page": 7
+        },
+        {
+          "id": "section-7",
+          "title": "7. Movement: transfer, payment and exchange",
+          "page": 8
+        },
+        {
+          "id": "section-8",
+          "title": "8. Four records and reserve movements",
+          "page": 9
+        },
+        {
+          "id": "section-9",
+          "title": "9. EU classification begins with the instrument",
+          "page": 10
+        },
+        {
+          "id": "section-10",
+          "title": "10. EMTs: the issuer claim and payment purpose coexist",
+          "page": 11
+        },
+        {
+          "id": "section-11",
+          "title": "11. ARTs: reference assets, reserves and redemption",
+          "page": 12
+        },
+        {
+          "id": "section-12",
+          "title": "12. Tokenised securities, funds and deposits",
+          "page": 13
+        },
+        {
+          "id": "section-13",
+          "title": "13. Activities and service-specific permissions",
+          "page": 14
+        },
+        {
+          "id": "section-14",
+          "title": "14. Stage 01: issuance and distribution",
+          "page": 15
+        },
+        {
+          "id": "section-15",
+          "title": "15. Stage 02: transfer and payment",
+          "page": 16
+        },
+        {
+          "id": "section-16",
+          "title": "16. Stage 03: exchange, trading and settlement",
+          "page": 17
+        },
+        {
+          "id": "section-17",
+          "title": "17. Stage 04: redemption, maturity and delivery",
+          "page": 18
+        },
+        {
+          "id": "section-18",
+          "title": "18. Cross-cutting operating duties",
+          "page": 19
+        },
+        {
+          "id": "section-19",
+          "title": "19. Worked case A: an EU EMT supplier payment",
+          "page": 20
+        },
+        {
+          "id": "section-20",
+          "title": "20. Worked case B: a manufacturer's debt security",
+          "page": 21
+        },
+        {
+          "id": "section-21",
+          "title": "21. Worked case C: SPV debt and two obligation chains",
+          "page": 22
+        },
+        {
+          "id": "section-22",
+          "title": "22. Worked case D: a gold-related ownership interest",
+          "page": 23
+        },
+        {
+          "id": "section-23",
+          "title": "23. Public examples: evidence of distinct roles",
+          "page": 24
+        },
+        {
+          "id": "section-24",
+          "title": "24. Evidence, records and settlement finality",
+          "page": 25
+        },
+        {
+          "id": "section-25",
+          "title": "25. Conclusions",
+          "page": 26
+        },
+        {
+          "id": "source-register",
+          "title": "Source register",
+          "page": 27
+        }
+      ]
+    }
+  ]
+}

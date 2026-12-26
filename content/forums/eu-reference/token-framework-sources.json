@@ -1,0 +1,402 @@
+[
+  {
+    "id": "R01",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 2: Scope",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-2-scope",
+    "locator": "Article 2(3)-(5); financial instruments, deposits and other exclusions",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R02",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 3: Definitions",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-3-definitions",
+    "locator": "Article 3(1), especially points 5-17 and 19-26",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R03",
+    "org": "ESMA",
+    "title": "Guidelines on qualification of crypto-assets as financial instruments",
+    "url": "https://www.esma.europa.eu/sites/default/files/2025-03/ESMA75453128700-1323_Guidelines_on_the_conditions_and_criteria_for_the_qualification_of_CAs_as_FIs.pdf",
+    "locator": "19 March 2025; paragraphs 11-17, 37-43; technology neutrality and collective investment",
+    "status": "Supervisory guidelines; case-by-case assessment remains necessary"
+  },
+  {
+    "id": "R04",
+    "org": "European Union",
+    "title": "MiFID II, Directive 2014/65/EU",
+    "url": "https://eur-lex.europa.eu/eli/dir/2014/65/oj/eng",
+    "locator": "Article 4 and Annex I, Sections A-C; see ESMA guidelines R03 for DLT interpretation",
+    "status": "Binding directive, as amended; national implementation applies"
+  },
+  {
+    "id": "R05",
+    "org": "European Union / ESMA",
+    "title": "MiFID II Article 5: Requirement for authorisation",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mifid-ii/article-5-requirement-authorisation",
+    "locator": "Article 5(1)-(3)",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R06",
+    "org": "European Union / ESMA",
+    "title": "MiFID II Article 6: Scope of authorisation",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mifid-ii/article-6-scope-authorisation",
+    "locator": "Article 6(1)-(3); ancillary services and service-specific authorisation",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R07",
+    "org": "ESMA",
+    "title": "Prospectus: EU prospectus regime and current legislation",
+    "url": "https://www.esma.europa.eu/issuer-disclosure/prospectus",
+    "locator": "Overview and legislation, including Listing Act developments",
+    "status": "Regulator explanation; applicable law and exemptions must be checked"
+  },
+  {
+    "id": "R08",
+    "org": "EBA",
+    "title": "Report on Tokenised Deposits",
+    "url": "https://eba.europa.eu/sites/default/files/2024-12/4b294386-1235-463f-b9b5-08f255160435/Report%20on%20Tokenised%20deposits.pdf",
+    "locator": "December 2024; executive summary and paragraphs 14-19",
+    "status": "Regulatory analysis and dated market observations"
+  },
+  {
+    "id": "R09",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 48: Public offer or admission to trading of EMTs",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-48-requirements-offer-public-or",
+    "locator": "Article 48(1)-(7); credit institution / EMI route, white paper and exceptions",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R10",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 49: Issuance and redeemability of EMTs",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-49-issuance-and-redeemability-e",
+    "locator": "Article 49(2)-(6); issuer claim, par issuance and redemption",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R11",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 54: Investment of funds received for EMTs",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-54-investment-funds-received",
+    "locator": "Separate bank accounts and investment of remaining safeguarded funds",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R12",
+    "org": "European Union",
+    "title": "Electronic Money Directive 2009/110/EC",
+    "url": "https://eur-lex.europa.eu/eli/dir/2009/110/oj/eng",
+    "locator": "Articles 2, 3(4), 6 and 7; e-money, distribution and safeguarding",
+    "status": "Binding directive, as amended; reform timing discussed separately"
+  },
+  {
+    "id": "R13",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 16: ART authorisation",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-16-authorisation",
+    "locator": "Article 16(1)-(4); issuer route, consent and limited exceptions",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R14",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 36: Reserve of assets",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-36-obligation-have-reserve-assets",
+    "locator": "Article 36(1)-(3), (6)-(9); reserve segregation, valuation, matching and audit",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R15",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 37: Custody of reserve assets",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-37-custody-reserve-assets",
+    "locator": "Article 37(1), (3)-(6); eligible custodians and asset-specific custody",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R16",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 39: ART right of redemption",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-39-right-redemption",
+    "locator": "Article 39(1)-(3); redemption routes and fees",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R17",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 50: Prohibition of granting interest",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-50-prohibition-granting-interest",
+    "locator": "EMT issuer and CASP obligations; holding-period remuneration",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R18",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 58: Additional EMT issuer obligations",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-58-specific-additional-obligations",
+    "locator": "Significant EMTs and non-Member-State currency references",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R19",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 59: CASP authorisation",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-59-authorisation",
+    "locator": "Article 59(1), (6)-(8); permitted services and cross-border provision",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R20",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 60: Services by existing financial entities",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-60-provision-crypto-asset-services",
+    "locator": "Article 60(1)-(8); equivalent services and notification route",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R21",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 70: Client crypto-assets, funds and payment services",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-70-safekeeping-clients-crypto-assets",
+    "locator": "Article 70(1)-(5), especially payment services in paragraph 4",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R22",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 75: Custody and administration",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-75-providing-custody-and",
+    "locator": "Client agreement, positions register, segregation and liability",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R23",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 77: Exchange for funds or other crypto-assets",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-77-exchange-crypto-assets-funds-or",
+    "locator": "Commercial policy, pricing and execution at displayed prices",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R24",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 78: Execution of orders",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-78-execution-orders-crypto-assets",
+    "locator": "Execution policy, client consent and settlement factors",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R25",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 79: Placing of crypto-assets",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-79-placing-crypto-assets",
+    "locator": "Placement agreement, target purchasers and conflicts",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R26",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 80: Reception and transmission of orders",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-80-reception-and-transmission-orders",
+    "locator": "Order-routing arrangements and conflicts safeguards",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R27",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 82: Transfer services on behalf of clients",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-82-providing-transfer-services",
+    "locator": "Transfer-service agreement, modalities, security, fees and governing law",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R28",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 73: Outsourcing",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-73-outsourcing",
+    "locator": "CASP responsibility, contracts, oversight and exit arrangements",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R29",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 143: Transitional measures",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-143-transitional-measures",
+    "locator": "Article 143(3) and (6); maximum CASP transition to 1 July 2026",
+    "status": "Binding provision; expiry is material at the report date"
+  },
+  {
+    "id": "R30",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 149: Entry into force and application",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application",
+    "locator": "Titles III-IV from 30 June 2024; general application from 30 December 2024",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R31",
+    "org": "European Union",
+    "title": "Payment Services Directive (EU) 2015/2366, PSD2",
+    "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng",
+    "locator": "Article 4 definitions, Article 37 and Annex I; payment services perimeter",
+    "status": "Binding directive, as amended; national implementation and exemptions matter"
+  },
+  {
+    "id": "R32",
+    "org": "EBA",
+    "title": "Opinion EBA/Op/2025/08 on PSD2-MiCA interplay",
+    "url": "https://www.eba.europa.eu/sites/default/files/2025-06/e2958c99-a1b0-4b07-9d31-bcba0a28dbe7/Opinion%20on%20the%20interplay%20between%20PSD2%20and%20MiCA.pdf",
+    "locator": "10 June 2025; executive summary and specific comments on EMT services",
+    "status": "Supervisory opinion / no-action advice; not a statutory exemption"
+  },
+  {
+    "id": "R33",
+    "org": "EBA",
+    "title": "Opinion EBA/OP/2026/01 on the end of the no-action transition",
+    "url": "https://www.eba.europa.eu/sites/default/files/2026-02/3b8b6f18-ca26-4ce1-83eb-d060276f3301/Opinion%20on%20the%20end%20of%20the%20NAL%20transition%20period.pdf",
+    "locator": "12 February 2026; paragraphs 7-15; authorisation scenarios and first-party EMT transfers",
+    "status": "Supervisory opinion; conditional treatment, not blanket relief"
+  },
+  {
+    "id": "R34",
+    "org": "European Parliament",
+    "title": "PSD3 procedure file 2023/0209(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0209(COD)",
+    "locator": "Events of 15-16 December 2026; second reading and final act signed",
+    "status": "Legislative progress evidence; does not establish application date"
+  },
+  {
+    "id": "R35",
+    "org": "European Parliament",
+    "title": "PSR procedure file 2023/0210(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD)",
+    "locator": "Events of 15-16 December 2026; second reading and final act signed",
+    "status": "Legislative progress evidence; does not establish application date"
+  },
+  {
+    "id": "R36",
+    "org": "Council of the European Union",
+    "title": "Position (EU) No 14/2026: Payment Services Regulation",
+    "url": "https://publications.europa.eu/resource/cellar/1aa07e68-e871-11f1-b745-01aa75ed71a1.0006.01/DOC_1",
+    "locator": "Adopted 29 October 2026; OJ C/2026/6165, 25 November 2026; recitals 28-30, Articles 118 and 124",
+    "status": "Council first-reading position, not the final applicable regulation"
+  },
+  {
+    "id": "R37",
+    "org": "European Union",
+    "title": "Regulation (EU) 2023/1113: Transfer of Funds Regulation",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng",
+    "locator": "Articles 2-3, 14 and 16; P2P scope, EMT treatment and self-hosted addresses",
+    "status": "Binding regulation; applies from 30 December 2024"
+  },
+  {
+    "id": "R38",
+    "org": "European Union",
+    "title": "Regulation (EU) 2024/1624: AML Regulation",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng",
+    "locator": "Article 90; general application from 10 July 2027, with specified later exceptions",
+    "status": "Adopted law with future general application at the report date"
+  },
+  {
+    "id": "R39",
+    "org": "European Union",
+    "title": "Regulation (EU) 2022/2554: DORA",
+    "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
+    "locator": "Articles 2, 6, 19, 28-30 and 64; entity scope, ICT controls and application",
+    "status": "Binding regulation; applies from 17 January 2025"
+  },
+  {
+    "id": "R40",
+    "org": "European Data Protection Board",
+    "title": "Guidelines 02/2025 on personal data through blockchain technologies",
+    "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en",
+    "locator": "Final version dated 7 July 2026; governance, data minimisation and privacy by design",
+    "status": "Supervisory guidelines interpreting GDPR"
+  },
+  {
+    "id": "R41",
+    "org": "European Union",
+    "title": "Regulation (EU) 2022/858: DLT Pilot Regime",
+    "url": "https://eur-lex.europa.eu/eli/reg/2022/858/oj/eng",
+    "locator": "Articles 4-10; infrastructure-specific permissions and limited exemptions",
+    "status": "Binding regulation; does not remove instrument classification"
+  },
+  {
+    "id": "R42",
+    "org": "European Union",
+    "title": "Directive 2011/61/EU: AIFMD",
+    "url": "https://eur-lex.europa.eu/eli/dir/2011/61/oj/eng",
+    "locator": "Article 4(1)(a) and Article 21; AIF definition and depositary functions, subject to amendments",
+    "status": "Binding directive, as amended; fund structure and national implementation matter"
+  },
+  {
+    "id": "R43",
+    "org": "Federal Republic of Germany",
+    "title": "Gesetz ueber elektronische Wertpapiere (eWpG)",
+    "url": "https://www.gesetze-im-internet.de/ewpg/BJNR142310021.html",
+    "locator": "Sections 2-3, 9 and 24-25; current official German text; amended 4 February 2026",
+    "status": "National statutory illustration; not a rule for every EU token"
+  },
+  {
+    "id": "R44",
+    "org": "Circle Internet Financial Europe SAS",
+    "title": "MiCA EURC White Paper",
+    "url": "https://www.circle.com/legal/mica-eurc-whitepaper",
+    "locator": "Publication date 30 October 2026; issuer information and Part D holder rights",
+    "status": "Issuer disclosure; not independent regulatory approval"
+  },
+  {
+    "id": "R45",
+    "org": "CACEIS",
+    "title": "Client subscriptions in Spiko tokenised money-market funds",
+    "url": "https://www.caceis.com/press-releases/caceis-records-client-subscriptions-in-spikos-tokenised-money-market-funds-on-public-blockchain",
+    "locator": "2024 announcement; UCITS units, depositary and investor wallet custody; later features described as future",
+    "status": "Dated participant statement; no claim that all future features launched"
+  },
+  {
+    "id": "R46",
+    "org": "World Bank / IBRD",
+    "title": "First issuer on Euroclear's new digital securities platform",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/10/24/world-bank-is-the-first-issuer-on-euroclear-s-new-digital-securities-platform",
+    "locator": "24 October 2023; EUR100m note, Euroclear platform, dealer and paying agent; English-law securities",
+    "status": "Historical issuance evidence; not evidence of a later redemption outcome"
+  },
+  {
+    "id": "R47",
+    "org": "Bank for International Settlements",
+    "title": "The tokenisation continuum, BIS Bulletin 72",
+    "url": "https://www.bis.org/publications/bulletin-72-tokenisation-continuum",
+    "locator": "11 April 2023; representation of assets and claims on programmable platforms",
+    "status": "Economic research; not EU legislation"
+  },
+  {
+    "id": "R48",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 4: Offers of other crypto-assets",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-4-offers-public-crypto-assets-other",
+    "locator": "Title II public-offer duties and exceptions; see Article 8 notification distinction",
+    "status": "Binding provision; do not confuse white-paper duties with issuer authorisation"
+  },
+  {
+    "id": "R49",
+    "org": "European Union / ESMA",
+    "title": "MiCA Article 76: Operation of a trading platform",
+    "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-76-operation-trading-platform-crypto",
+    "locator": "Trading rules, participant access, settlement arrangements and principal-trading constraints",
+    "status": "Binding provision; ESMA rulebook reproduction"
+  },
+  {
+    "id": "R50",
+    "org": "European Central Bank",
+    "title": "Financial vehicle corporation statistics",
+    "url": "https://www.ecb.europa.eu/stats/financial_corporations/financial_vehicle_corporations/html/index.en.html",
+    "locator": "Overview: vehicle-issued instruments, asset holdings, and separate asset/liability statistics",
+    "status": "Institutional statistical explanation; not classification of the fictional SPV on-lending case"
+  }
+]

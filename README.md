@@ -26,6 +26,8 @@ Node.js 20+ is supported. Run npm run build to validate all links, report sectio
 - public/reports/<chapter>/<slug>/index.html: 22 full report pages
 - public/data/catalog.json and public/data/reports/*.json: report metadata and authoring structures
 - public/evidence/: evidence registry
+- public/forums/: Forums landing page, EU Reference reading view and exact published PDF
+- content/forums/eu-reference/: second-edition report text, references and PDF contents mapping
 - public/methodology/: research methods
 - scripts/validate.mjs: checks static routes, pages and content
 - .github/workflows/validate.yml: checks pull requests and pushes
@@ -35,3 +37,9 @@ Node.js 20+ is supported. Run npm run build to validate all links, report sectio
 This repository contains already-rendered static HTML and the source data. The research JSON is NOT compiled into HTML automatically. When adding or revising a report, update its HTML, the matching chapter index, and the report catalog together; run npm run build before committing.
 
 Numerical scenarios are illustrative unless otherwise attributed. Research sources are selective and should be verified independently for external publication. This repository is not a live financial application.
+
+## Forums / EU Reference
+
+The Forums menu precedes Research across the site. `/forums/` lists the EU Reference publication at `/forums/eu-reference/token-framework/`, with a persistent contents pane, reading/PDF views and download access to the unchanged 30-page second-edition PDF.
+
+After editing the forum Markdown or source register, regenerate its static pages with `python3 scripts/build-forum-eu-reference.py`, then run `npm run build`. The publication's 27 section-to-page mappings are recorded in `content/forums/eu-reference/token-framework-toc.json`; public metadata and the PDF checksum are in `public/data/forums.json`.

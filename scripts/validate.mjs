@@ -14,6 +14,11 @@ function walk(dir){for(const name of fs.readdirSync(dir)){const full=path.join(d
 walk(pub);
 for(const p of pages){
  const text=fs.readFileSync(p,'utf8');
+ if(text.includes('class="site-header"')){
+  const forums=text.indexOf('href="/forums/"');
+  const research=text.indexOf('<summary>Research');
+  ok(forums>=0&&forums<research,'Forums must precede Research in '+p);
+ }
  for(const [,href] of text.matchAll(/href="([^"]+)"/g)){
   ok(!href.includes('{')&&!href.includes('}'),'Template link in '+p+': '+href);
   if(href.startsWith('/')){
@@ -34,5 +39,24 @@ for(const report of catalog.reports){
 for(const alias of ['rwa/index.html','reports/rwa/index.html'])ok(has(alias),'Missing shorthand route '+alias);
 ok(read('index.html').includes('Beyond Tokens.'),'Missing original hero');
 ok(read('index.html').includes('Programme-%1'),'Incorrect header');
+const forumCatalog=JSON.parse(read('data/forums.json'));
+for(const publication of forumCatalog.publications){
+ const route=publication.url.replace(/^\/+/, '')+'index.html';
+ const html=read(route);
+ ok(read('forums/index.html').includes('href="'+publication.url+'"'),'Missing Forums publication link');
+ ok(has(publication.pdf.replace(/^\/+/,'')),'Missing Forums PDF');
+ ok(publication.contents.length===27,'EU reference must include all 27 contents entries');
+ for(const section of publication.contents){
+  ok(html.includes('id="'+section.id+'"'),'Missing forum section '+section.id);
+  ok(html.includes('href="#'+section.id+'"'),'Missing Contents link '+section.id);
+  const block=html.match(new RegExp('<section id="'+section.id+'"[\\s\\S]*?</section>'))?.[0]||'';
+  ok(block.length>250,'Empty forum section '+section.id);
+ }
+ for(const marker of ['EUR265,000','OperatingCo','MiCA','id="reading-view"','id="pdf-view"'])ok(html.includes(marker),'Missing EU reference content '+marker);
+ ok(!html.includes('{{')&&!html.includes('<!-- PAGE -->'),'Unrendered forum source markup');
+ const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+ ok(ids.length===new Set(ids).size,'Duplicate IDs in EU reference');
+ for(const [,href] of html.matchAll(/href="#([^"]+)"/g))ok(ids.includes(href),'Broken reference anchor '+href);
+}
 if(errors.length){console.error('Validation issues: '+errors.length);errors.forEach(x=>console.error(' - '+x));process.exit(1)}
 console.log('TSP-01 validated: '+chapters.length+' chapters; '+catalog.reports.length+' full reports; '+pages.length+' HTML pages.');
