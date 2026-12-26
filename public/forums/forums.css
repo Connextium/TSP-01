@@ -57,4 +57,30 @@ html.forums-document{scroll-padding-top:0;scroll-behavior:auto}
 @media(max-width:900px){.forum-report-layout{padding-top:20px}.forum-report-layout .forum-toc{padding:12px;margin-bottom:22px}}
 @media(max-width:520px){.forum-report-layout .forum-heading .r-title{font-size:28px}.forum-report-layout .forum-section h2{font-size:24px}.forum-report-layout .forum-figure{padding:10px}.forum-report-layout .forum-sources li{gap:10px}}
 
+/* Keep the Forums index consistent with the compact report reader. */
+.forum-landing-layout{padding-top:30px;padding-bottom:48px}
+.forum-landing-layout .forum-heading{padding-bottom:22px;margin-bottom:24px}
+.forum-landing-layout .forum-heading .r-title{font-size:clamp(28px,2.7vw,38px);line-height:1.15;margin:12px 0 16px}
+.forum-landing-layout .forum-heading .eyeb{font-size:13px}
+.forum-landing-layout .forum-lead{font-size:17px;line-height:1.5;margin-bottom:0}
+.forum-landing-layout .forum-toc-title{font-size:15px}
+.forum-landing-layout .forum-hub-toc>a{font-size:14px;line-height:1.45;padding:8px 10px;margin-top:4px}
+.forum-landing-layout .forum-category-head{gap:14px;margin-bottom:14px}
+.forum-landing-layout .forum-category-head h2{font-size:26px;line-height:1.25}
+.forum-landing-layout .forum-paper-card{padding:20px 22px}
+.forum-landing-layout .forum-paper-label{font-size:13px;line-height:1.5}
+.forum-landing-layout .forum-paper-card h3{font-size:clamp(24px,2.2vw,30px);line-height:1.2;margin:10px 0 14px}
+.forum-landing-layout .forum-paper-card>p{font-size:16px;line-height:1.6;margin:0 0 14px}
+.forum-landing-layout .forum-paper-topics{gap:6px;margin:16px 0}
+.forum-landing-layout .forum-paper-topics span{font-size:13px;line-height:1.4;padding:4px 8px}
+.forum-landing-layout .forum-paper-facts{gap:12px 24px;padding:16px 0;margin:0}
+.forum-landing-layout .forum-paper-facts dt{font-size:13px;line-height:1.4}
+.forum-landing-layout .forum-paper-facts dd{font-size:14px;line-height:1.5;margin-top:3px}
+.forum-landing-layout .forum-actions{gap:10px;margin-top:16px}
+.forum-landing-layout .forum-button{font-size:14px;padding:8px 13px}
+@media(min-width:901px){.forum-landing-layout{grid-template-columns:240px minmax(0,1fr);gap:32px}}
+@media(min-width:1101px){.forum-landing-layout .forum-paper-facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){.forum-landing-layout{padding-top:20px}.forum-landing-layout .forum-toc{gap:12px;padding:12px;margin-bottom:22px}.forum-landing-layout .forum-hub-toc>a{margin-top:0}}
+@media(max-width:520px){.forum-landing-layout .forum-paper-card{padding:16px}.forum-landing-layout .forum-paper-facts{gap:12px 14px}.forum-landing-layout .forum-heading .r-title{font-size:28px}}
+
 @media print{.site-header,.forum-toc,.r-footer,.forum-toolbar,.forum-pdf{display:none!important}.forum-layout{display:block;width:100%;padding:0}.forum-section{break-inside:auto}.forum-table-wrap{overflow:visible}.forum-table-wrap table{min-width:0}.forum-reading{display:block!important}.forum-section h2{break-after:avoid}.forum-figure{break-inside:avoid}}
