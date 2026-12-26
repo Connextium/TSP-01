@@ -665,13 +665,13 @@
       "chapter": "tokenization",
       "slug": "eu-token-framework-brief",
       "title": "Token Framework: Purpose, Rights, Movement and EU Permissions",
-      "subtitle": "Eight-page EU brief with four practical examples",
-      "abstract": "An eight-page EU token framework covering economic purpose, holder rights, issuer and obligor roles, lifecycle movements, activity permissions and evidence. Four worked cases illustrate EMT supplier payments, manufacturer debt, gold ownership and SPV debt.",
+      "subtitle": "Nine-page EU brief with four practical examples",
+      "abstract": "An nine-page EU token framework covering economic purpose, holder rights, issuer and obligor roles, lifecycle movements, activity permissions and evidence. Four worked cases illustrate EMT supplier payments, manufacturer debt, gold ownership and SPV debt. An alphabetical appendix expands 20 abbreviations.",
       "priority": "Brief edition",
       "format": "brief",
-      "pdfPages": 8,
-      "pdfSha256": "513b56018b40f99db54776e1712438e22f5add7a92d0c917ec7c9bed7ea39495",
-      "pdf": "/reports/tokenization/eu-token-framework-brief/assets/TSP_01_Token_Framework_EU_Brief_8_Pages_2026-12-25.pdf",
+      "pdfPages": 9,
+      "pdfSha256": "190e55bccb4b887335bf12499b6af1fcf341b9e760c4e53003fc6f53f8a8ba12",
+      "pdf": "/reports/tokenization/eu-token-framework-brief/assets/TSP_01_Token_Framework_EU_Brief_9_Pages_2026-12-25.pdf",
       "researchCutoff": "2026-12-25",
       "sourceEdition": 2,
       "sourceUrl": "/forums/eu-reference/token-framework/",
@@ -733,6 +733,12 @@
           "page": 8,
           "label": "Evidence, clock and sources",
           "title": "8. Evidence, regulatory clock and sources"
+        },
+        {
+          "id": "abbreviations",
+          "page": 9,
+          "label": "Appendix A: Abbreviations",
+          "title": "Appendix A. Abbreviations"
         }
       ]
     }

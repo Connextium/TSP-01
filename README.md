@@ -52,8 +52,8 @@ The publication manifest and guide are in `content/reports/tokenisation-combined
 
 The companion page is titled **Tokenisation Cases and Lifecycle Illustrations**; its existing URL and original PDF are retained.
 
-## Token Framework / Eight-page brief
+## Token Framework / Nine-page brief
 
-`/reports/tokenization/eu-token-framework-brief/` is the highlighted framework entry within Chapter 01's Extensible Research Structure. It contains an eight-page PDF, the equivalent compact reading view, page navigation and links to the full EU Reference. Each of the four numerical examples has a dedicated page. The brief retains the full report's research cut-off and source IDs.
+`/reports/tokenization/eu-token-framework-brief/` is the highlighted framework entry within Chapter 01's Extensible Research Structure. It contains a nine-page PDF, the equivalent compact reading view, page navigation and links to the full EU Reference. Each of the four numerical examples has a dedicated page. Appendix A expands 20 abbreviations in alphabetical order on page 9. The brief retains the full report's research cut-off and source IDs; the earlier eight-page PDF remains available at its original asset URL.
 
 The authored source is `content/reports/eu-token-framework-brief.md`. Build the PDF and publication with `python3 scripts/build-eu-token-brief.py --build-pdf --pdf-output <absolute-output.pdf>`. Without `--build-pdf`, the script reuses the checked PDF to regenerate the page and catalogs. PDF generation needs ReportLab, PyMuPDF and the DejaVu fonts; the deployed static site only needs its normal Node validation command.

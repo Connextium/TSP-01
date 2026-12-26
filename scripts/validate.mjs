@@ -35,7 +35,7 @@ for(const report of catalog.reports){
  if(!has(reportHtml))continue;
  const html=read(reportHtml);
  if(['visual-reference','brief'].includes(report.format)){
-  const expectedPages=report.format==='brief'?8:15;
+  const expectedPages=report.format==='brief'?9:15;
   ok(report.pdfPages===expectedPages&&report.contents.length===expectedPages,'Incorrect PDF publication page count');
   ok(html.includes('data-initial-view="pdf"'),'PDF publication must open in PDF view');
   ok(html.includes('href="'+report.euReferenceUrl+'"'),'Missing Forums EU Reference link');

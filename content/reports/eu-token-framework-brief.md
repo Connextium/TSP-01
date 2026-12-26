@@ -264,3 +264,40 @@ Reference IDs retain the full report's numbering and link to the underlying prim
 {{FULL_REFERENCE}}
 
 This brief retains the original assessment's cut-off. National transfer rules, exemptions, current permissions and insolvency priorities remain fact-dependent. The fictional cases establish neither investment performance nor repayment certainty.
+
+<!-- PAGE -->
+
+# Appendix A. Abbreviations
+
+Abbreviations are listed alphabetically. Terms joined by a slash in the report are expanded separately.
+
+| Abbreviation | Full name |
+| --- | --- |
+| AML | Anti-money laundering |
+| ART | Asset-referenced token |
+| CASP | Crypto-asset service provider |
+| CSD | Central securities depository |
+| DLT | Distributed ledger technology |
+| DORA | Digital Operational Resilience Act |
+| EBA | European Banking Authority |
+| EMI | Electronic money institution |
+| EMT | Electronic money token (also called an e-money token) |
+| GDPR | General Data Protection Regulation |
+| IFRS | International Financial Reporting Standards |
+| MiCA | Markets in Crypto-assets Regulation |
+| MTF | Multilateral trading facility |
+| OTF | Organised trading facility |
+| PSD2 | Second Payment Services Directive |
+| PSD3 | Third Payment Services Directive |
+| PSR | Payment Services Regulation |
+| RWA | Real-world asset |
+| SPV | Special purpose vehicle |
+| TFR | Transfer of Funds Regulation |
+
+**Usage in this report.** RWA refers to a real-world asset in the tokenisation context. PSD3 is the short name for the directive on payment services and electronic money services. The abbreviations identify instruments, entities, technologies or regulatory frameworks; they do not establish a provider's authorisation or a legal instrument's application date.
+
+## Terminology references
+
+The original source register covers MiCA definitions [R02], securities terms [R04], electronic money institutions [R12], payment services [R31] [R34] [R35], transfer information [R37], operational resilience [R39] and data protection [R40].
+
+{{ABBREVIATION_SOURCES}}
