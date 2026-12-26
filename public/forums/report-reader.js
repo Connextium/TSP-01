@@ -23,8 +23,13 @@
     });
   }
   function loadPdf(link = current) {
-    const src = `${layout.dataset.reportPdf}#page=${link.dataset.page}&view=FitH`;
+    const pageMode = layout.dataset.pdfPageMode === 'none' ? '&pagemode=none' : '';
+    // A new document URL makes embedded PDF viewers apply the page fragment reliably.
+    const separator = layout.dataset.reportPdf.includes('?') ? '&' : '?';
+    const src = `${layout.dataset.reportPdf}${separator}readerPage=${link.dataset.page}#page=${link.dataset.page}&view=FitH${pageMode}`;
     if (frame.getAttribute('src') !== src) frame.src = src;
+    const openLink = pdf.querySelector('[data-pdf-open]');
+    if (openLink) openLink.href = src;
   }
   function setView(next) {
     const selected = links.find(link => link.hash === location.hash);
@@ -56,6 +61,16 @@
     if (mobile.matches) setContents(false);
   }));
   views.forEach(button => button.addEventListener('click', () => setView(button.dataset.view)));
+  document.querySelectorAll('[data-open-pdf]').forEach(button => button.addEventListener('click', event => {
+    const link = links.find(item => item.dataset.page === button.dataset.openPdf);
+    if (!link) return;
+    event.preventDefault();
+    history.pushState(null, '', link.hash);
+    setCurrent(link);
+    setView('pdf');
+    pdf.scrollIntoView({block: 'start'});
+    if (mobile.matches) setContents(false);
+  }));
   toggle.addEventListener('click', () => setContents(contents.hidden));
   window.addEventListener('resize', updateViewport);
   window.addEventListener('hashchange', () => {
@@ -86,10 +101,14 @@
   }, {passive: true});
   updateViewport();
   setCurrent(current);
+  if (layout.dataset.initialView === 'pdf') setView('pdf');
   window.addEventListener('load', () => {
     const initial = links.find(link => link.hash === location.hash);
     if (initial) {
-      document.querySelector(initial.hash)?.scrollIntoView({block: 'start'});
+      if (mode === 'pdf') {
+        loadPdf(initial);
+        pdf.scrollIntoView({block: 'start'});
+      } else document.querySelector(initial.hash)?.scrollIntoView({block: 'start'});
       setCurrent(initial);
     }
   }, {once: true});

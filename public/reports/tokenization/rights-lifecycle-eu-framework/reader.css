@@ -1,0 +1,16 @@
+.nav .reports-nav-link[aria-current="page"]{color:#302e2b;border-bottom:2px solid #81715f;padding-bottom:6px}
+.combined-report .forum-heading .r-title{font-size:clamp(26px,2.35vw,32px);line-height:1.2;margin:10px 0 12px}
+.combined-lead{font:16px/1.55 system-ui,sans-serif;color:#605950;margin:0 0 12px}
+.combined-report .forum-report-meta{margin:12px 0;gap:5px 16px}
+.combined-report .forum-toolbar{margin-top:12px}
+.combined-actions{display:flex;gap:10px;flex-wrap:wrap}
+.combined-report .forum-heading{padding-bottom:18px;margin-bottom:20px}
+.combined-report .forum-toc-group{margin-top:15px}
+.combined-report .forum-pdf iframe{height:max(620px,calc(100dvh - 145px))}
+.combined-guide-intro{font:16px/1.65 system-ui,sans-serif;color:#605950;margin:0 0 24px}
+.combined-guide-intro a,.combined-sheet-link{text-decoration:underline;text-underline-offset:3px;color:#356580}
+.combined-points{margin:0 0 12px;padding-left:22px;font:15px/1.6 system-ui,sans-serif;color:#514a40}
+.combined-points li{margin:5px 0}
+.combined-sheet-link{font:14px/1.5 system-ui,sans-serif}
+@media(max-width:900px){.combined-report .forum-toc-links{max-height:48vh}.combined-report .forum-pdf iframe{height:75dvh;min-height:480px}}
+@media(max-width:520px){.combined-actions{gap:8px}.combined-actions .forum-button{flex:1}.combined-report .forum-heading .r-title{font-size:26px}}

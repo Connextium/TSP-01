@@ -4,7 +4,7 @@
 **Vercel project:** tsp-01 (prj_MNiKNfm01sc3SQURCcKdJWmr2oaK)
 **Intended repository:** Connextium/TSP-01
 
-This is an export of the exact live static HTML/CSS/JavaScript website. The deployed public/ directory contains the animated hero, nine chapter indexes, 22 full research reports, ACTOR, the evidence library, methodology, styles, and research data catalogs.
+This is an export of the exact live static HTML/CSS/JavaScript website. The deployed public/ directory contains the animated hero, nine chapter indexes, 22 full research reports and a combined visual reference, ACTOR, the evidence library, methodology, styles, and research data catalogs.
 
 ## Develop and validate
 
@@ -23,7 +23,7 @@ Node.js 20+ is supported. Run npm run build to validate all links, report sectio
 - public/index.html: Homepage with water-ripple hero
 - public/styles.css, hero.js, report-filter.js: visual and interactive assets
 - public/research/<chapter>/index.html: 9 chapter landing pages
-- public/reports/<chapter>/<slug>/index.html: 22 full report pages
+- public/reports/<chapter>/<slug>/index.html: 23 report and visual-reference pages
 - public/data/catalog.json and public/data/reports/*.json: report metadata and authoring structures
 - public/evidence/: evidence registry
 - public/forums/: Forums landing page, EU Reference reading view and exact published PDF
@@ -43,3 +43,9 @@ Numerical scenarios are illustrative unless otherwise attributed. Research sourc
 The Forums menu precedes Research across the site. `/forums/` lists the EU Reference publication at `/forums/eu-reference/token-framework/`, with a persistent contents pane, reading/PDF views and download access to the unchanged 30-page second-edition PDF.
 
 After editing the forum Markdown or source register, regenerate its static pages with `python3 scripts/build-forum-eu-reference.py`, then run `npm run build`. The publication's 27 section-to-page mappings are recorded in `content/forums/eu-reference/token-framework-toc.json`; public metadata and the PDF checksum are in `public/data/forums.json`.
+
+## Chapter 01 / Combined visual reference
+
+`/reports/tokenization/rights-lifecycle-eu-framework/` opens the unchanged 15-sheet combined second-edition PDF, with left-hand sheet navigation, a compact reading guide, PDF download and a link to the EU Reference in Forums. Its Chapter 01 entry is appended inside **Extensible Research Structure**, after the three existing study cards. The Reports library also lists it under Chapter 01.
+
+The publication manifest and guide are in `content/reports/tokenisation-combined-edition-2.json`. Regenerate the page and indexes with `python3 scripts/build-combined-token-reference.py`, then run `npm run build`. Visual references use sheet mappings and a PDF checksum rather than the section schema used by full research studies.

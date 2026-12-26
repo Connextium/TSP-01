@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 const pub=path.resolve('public');
 const errors=[];
 const ok=(yes,message)=>{if(!yes)errors.push(message)};
@@ -7,7 +8,7 @@ const has=(p)=>fs.existsSync(path.join(pub,p));
 const read=(p)=>fs.readFileSync(path.join(pub,p),'utf8');
 const chapters=['tokenization','rwa','money','capital','liquidity','settlement','dlt','controls','governance'];
 const catalog=JSON.parse(read('data/catalog.json'));
-ok(catalog.reports.length===22,'Expected 22 reports');
+ok(catalog.reports.length===23,'Expected 23 reports and references');
 for(const name of ['index.html','styles.css','hero.js','report-filter.js','research/index.html','reports/index.html','methodology/index.html','evidence/index.html'])ok(has(name),'Missing '+name);
 const pages=[];
 function walk(dir){for(const name of fs.readdirSync(dir)){const full=path.join(dir,name);if(fs.statSync(full).isDirectory())walk(full);else if(name==='index.html')pages.push(full)}}
@@ -33,7 +34,28 @@ for(const report of catalog.reports){
  ok(has(reportHtml),'Missing report '+report.url);
  if(!has(reportHtml))continue;
  const html=read(reportHtml);
- for(const section of ['id="literature"','id="architecture"','id="worked-case"','id="failure"','id="references"'])ok(html.includes(section),'Missing '+section+' in '+report.url);
+ if(report.format==='visual-reference'){
+  ok(report.pdfPages===15&&report.contents.length===15,'Combined reference must retain all 15 sheets');
+  ok(html.includes('data-initial-view="pdf"'),'Combined reference must open in PDF view');
+  ok(html.includes('href="'+report.euReferenceUrl+'"'),'Missing Forums EU Reference link');
+  const pdfPath=report.pdf.replace(/^\/+/, '');
+  ok(has(pdfPath),'Missing combined reference PDF');
+  if(has(pdfPath))ok(createHash('sha256').update(fs.readFileSync(path.join(pub,pdfPath))).digest('hex')===report.pdfSha256,'Combined PDF differs from the saved second edition');
+  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  ok(ids.length===new Set(ids).size,'Duplicate combined reference IDs');
+  for(const [index,sheet] of report.contents.entries()){
+   ok(sheet.page===index+1,'Incorrect combined PDF sheet order');
+   ok(ids.includes(sheet.id),'Missing combined reference sheet '+sheet.id);
+   ok(html.includes('href="#'+sheet.id+'" data-page="'+sheet.page+'"'),'Missing combined Contents mapping '+sheet.id);
+   ok(html.includes('data-open-pdf="'+sheet.page+'"'),'Missing PDF sheet link '+sheet.id);
+  }
+  const chapter=read('research/'+report.chapter+'/index.html');
+  const extension=chapter.slice(chapter.indexOf('id="extensible-research-structure"'));
+  ok(extension.includes('href="'+report.url+'"'),'Combined reference must be appended within Extensible Research Structure');
+  ok(read('reports/index.html').includes('href="'+report.url+'"'),'Missing combined reference in Reports library');
+ }else{
+  for(const section of ['id="literature"','id="architecture"','id="worked-case"','id="failure"','id="references"'])ok(html.includes(section),'Missing '+section+' in '+report.url);
+ }
  ok(read('research/'+report.chapter+'/index.html').includes('href="'+report.url+'"'),'Missing chapter report link '+report.url);
 }
 for(const alias of ['rwa/index.html','reports/rwa/index.html'])ok(has(alias),'Missing shorthand route '+alias);
@@ -59,4 +81,4 @@ for(const publication of forumCatalog.publications){
  for(const [,href] of html.matchAll(/href="#([^"]+)"/g))ok(ids.includes(href),'Broken reference anchor '+href);
 }
 if(errors.length){console.error('Validation issues: '+errors.length);errors.forEach(x=>console.error(' - '+x));process.exit(1)}
-console.log('TSP-01 validated: '+chapters.length+' chapters; '+catalog.reports.length+' full reports; '+pages.length+' HTML pages.');
+console.log('TSP-01 validated: '+chapters.length+' chapters; '+catalog.reports.length+' reports and references; '+pages.length+' HTML pages.');
